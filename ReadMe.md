@@ -1,515 +1,202 @@
-<!-- ═══════════════════════ HEADER ═══════════════════════ -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:F0F9FF,45:BAE6FD,100:38BDF8&height=220&section=header&text=Harsh%20Pardhi&fontSize=60&fontColor=0C4A6E&fontAlignY=36&desc=Applied%20AI%20Engineer&descSize=24&descColor=0369A1&descAlignY=58&animation=fadeIn" alt="Harsh Pardhi, Applied AI Engineer" />
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20,24&height=230&section=header&text=Harsh%20Pardhi&fontSize=62&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Applied%20AI%20%2F%20GenAI%20Engineer&descSize=22&descAlignY=58" width="100%" alt="Header"/>
-
-<a href="https://github.com/HP04Harsh">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=820&height=45&lines=Agentic+AI+Systems+%26+Enterprise+RAG+on+Azure;Azure+OpenAI+%7C+LangGraph+%7C+MCP+%7C+Copilot+Studio;I+ship+AI+agents+into+production%2C+not+just+demos;Automate+the+manual+parts.+Build+agents+that+scale." alt="Typing SVG"/>
-</a>
+<a href="https://harsh-pardhi.vercel.app"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3200&pause=900&color=0284C7&center=true&vCenter=true&width=780&lines=I+build+AI+assistants+that+people+can+trust;RAG+%C2%B7+AI+agents+%C2%B7+Azure+OpenAI+%C2%B7+LangGraph;Software+Engineer+at+Hexaware+Technologies;Open+to+Applied+AI+Engineer+roles" alt="Typing intro" /></a>
 
 <br/><br/>
 
-<a href="https://harsh-pardhi.vercel.app"><img src="https://img.shields.io/badge/🌐_Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-<a href="https://linkedin.com/in/harsh-pardhi"><img src="https://img.shields.io/badge/💼_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:harshpardhi477@gmail.com"><img src="https://img.shields.io/badge/📧_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://harsh-pardhi.vercel.app/Harsh_Pardhi_Resume.pdf"><img src="https://img.shields.io/badge/📄_Resume-4285F4?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume"/></a>
-<a href="https://huggingface.co/HarshG05"><img src="https://img.shields.io/badge/🤗_HuggingFace-FFD21E?style=for-the-badge&logoColor=black" alt="HuggingFace"/></a>
+<a href="https://harsh-pardhi.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0C4A6E?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://linkedin.com/in/harsh-pardhi"><img src="https://img.shields.io/badge/LinkedIn-0284C7?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:harshpardhi477@gmail.com"><img src="https://img.shields.io/badge/Email-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://harsh-pardhi.vercel.app/Harsh_Pardhi_Resume.pdf"><img src="https://img.shields.io/badge/Resume-38BDF8?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume"/></a>
 
-<br/><br/>
+<br/>
 
-<img src="https://img.shields.io/badge/🟢_Open_to-Applied_AI_/_GenAI_Roles-38BDF8?style=flat-square" alt="Open to work"/>
-<img src="https://img.shields.io/badge/🌏_Relocate-Bengaluru_·_Hyderabad_·_Pune_·_Chennai_·_Remote-8B5CF6?style=flat-square" alt="Relocation"/>
-<img src="https://komarev.com/ghpvc/?username=HP04Harsh&label=Profile+Views&color=38bdf8&style=flat-square" alt="Views"/>
+<sub>Bengaluru · Hyderabad · Pune · Chennai · Remote</sub>
 
 </div>
 
 <br/>
 
-<!-- ═══════════════════════ BENTO: ABOUT ═══════════════════════ -->
-<table width="100%">
+<table align="center">
 <tr>
-<td width="62%" valign="top">
+<td align="center" width="25%"><h2>2+</h2><sub>years building AI and automation</sub></td>
+<td align="center" width="25%"><h2>2</h2><sub>production Copilot Studio assistants</sub></td>
+<td align="center" width="25%"><h2>60–70%</h2><sub>faster migration support response</sub></td>
+<td align="center" width="25%"><h2>5,000+</h2><sub>users migrated to Microsoft 365</sub></td>
+</tr>
+</table>
 
-### 👋 About Me
+---
 
-Production **GenAI engineer** building **agentic AI systems** and **enterprise RAG** on Azure. I ship AI agents into live enterprise environments with a focus on **retrieval quality, guardrails, least-privilege access, latency and cost**, not just prototypes.
+## 👋 About
 
-> *If something is being done by hand (a migration, a permissions audit, a report rebuilt every Monday), it shouldn't be. I find it, script it in PowerShell or Python, and wire it through an AI agent instead of only a cron job.*
+I am a Software Engineer at Hexaware Technologies. I build AI assistants, RAG applications and agents on Azure and Microsoft 365, and I add the checks that make them safe to use: source citations, human approval, guardrails and evaluation.
+
+---
+
+## 🧰 Tech stack
+
+<h4 align="center">AI and LLMs</h4>
+<p align="center">
+<img src="https://img.shields.io/badge/RAG-0284C7?style=for-the-badge&logo=openai&logoColor=white" alt="RAG"/>
+<img src="https://img.shields.io/badge/AI%20Agents-0284C7?style=for-the-badge" alt="AI Agents"/>
+<img src="https://img.shields.io/badge/Prompt%20Engineering-0284C7?style=for-the-badge" alt="Prompt Engineering"/>
+<img src="https://img.shields.io/badge/Azure%20OpenAI-0284C7?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure OpenAI"/>
+<img src="https://img.shields.io/badge/Azure%20AI%20Foundry-0284C7?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure AI Foundry"/>
+<img src="https://img.shields.io/badge/Azure%20AI%20Search-0284C7?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure AI Search"/>
+<img src="https://img.shields.io/badge/Copilot%20Studio-0284C7?style=for-the-badge&logo=microsoft&logoColor=white" alt="Copilot Studio"/>
+<img src="https://img.shields.io/badge/MCP-0284C7?style=for-the-badge" alt="MCP"/>
+</p>
+
+<h4 align="center">Frameworks and evaluation</h4>
+<p align="center">
+<img src="https://img.shields.io/badge/LangChain-0EA5E9?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"/>
+<img src="https://img.shields.io/badge/LangGraph-0EA5E9?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph"/>
+<img src="https://img.shields.io/badge/LangSmith-0EA5E9?style=for-the-badge&logo=langchain&logoColor=white" alt="LangSmith"/>
+<img src="https://img.shields.io/badge/Langfuse-0EA5E9?style=for-the-badge" alt="Langfuse"/>
+<img src="https://img.shields.io/badge/RAGAS-0EA5E9?style=for-the-badge" alt="RAGAS"/>
+<img src="https://img.shields.io/badge/Guardrails-0EA5E9?style=for-the-badge" alt="Guardrails"/>
+</p>
+
+<h4 align="center">Code</h4>
+<p align="center">
+<img src="https://img.shields.io/badge/Python-38BDF8?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/FastAPI-38BDF8?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
+<img src="https://img.shields.io/badge/Bash-38BDF8?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash"/>
+<img src="https://img.shields.io/badge/PowerShell-38BDF8?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell"/>
+<img src="https://img.shields.io/badge/Git-38BDF8?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+<img src="https://img.shields.io/badge/GitHub-38BDF8?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</p>
+
+<h4 align="center">Cloud and DevOps</h4>
+<p align="center">
+<img src="https://img.shields.io/badge/Azure-0EA5E9?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure"/>
+<img src="https://img.shields.io/badge/Docker-0EA5E9?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+<img src="https://img.shields.io/badge/Kubernetes-0EA5E9?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes"/>
+<img src="https://img.shields.io/badge/Terraform-0EA5E9?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform"/>
+<img src="https://img.shields.io/badge/Azure%20DevOps-0EA5E9?style=for-the-badge&logo=azuredevops&logoColor=white" alt="Azure DevOps"/>
+<img src="https://img.shields.io/badge/Linux-0EA5E9?style=for-the-badge&logo=linux&logoColor=white" alt="Linux"/>
+</p>
+
+<h4 align="center">Microsoft 365 and Power Platform</h4>
+<p align="center">
+<img src="https://img.shields.io/badge/Power%20Automate-0284C7?style=for-the-badge&logo=powerautomate&logoColor=white" alt="Power Automate"/>
+<img src="https://img.shields.io/badge/Power%20Apps-0284C7?style=for-the-badge&logo=powerapps&logoColor=white" alt="Power Apps"/>
+<img src="https://img.shields.io/badge/Power%20BI-0284C7?style=for-the-badge&logo=powerbi&logoColor=white" alt="Power BI"/>
+<img src="https://img.shields.io/badge/SharePoint-0284C7?style=for-the-badge&logo=microsoftsharepoint&logoColor=white" alt="SharePoint"/>
+<img src="https://img.shields.io/badge/ShareGate-0284C7?style=for-the-badge" alt="ShareGate"/>
+</p>
+
+---
+
+## 💼 Impact at work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**🤖 Copilot Studio assistants**<br/>
+Deployed 2 production assistants. The support assistant resolves most migration issues from approved guides and cut the team's average response time for troubleshooting help by **60–70%**. The PMO assistant gives leaders the latest report before the weekly status call and cut their effort by **30–40%**.
 
 </td>
-<td width="38%" valign="top">
+<td width="50%" valign="top">
 
-### ⚡ Quick Facts
-
-📍 **Gondia, Maharashtra**, India
-🏢 **Software Engineer**, Hexaware (Chennai)
-🗓️ Shipping in production since **Jul 2024**
-🎓 **BCA** · CGPA 8.90 → **MCA** (pursuing)
-🌏 Open to relocate or remote
-⏱️ IST (UTC+5:30) · replies within 24h
+**⚙️ Workflow automation**<br/>
+Built **15–20+ Power Automate workflows** that ran the full user journey of a multi-tenant Microsoft 365 migration, triggered by each user's move date instead of manual coordination.
 
 </td>
 </tr>
 <tr>
-<td valign="top">
+<td width="50%" valign="top">
 
-### 🔭 Currently Building
-
-🟢 **InfraGenie v2**: LangGraph + MCP + AKS
-🔨 **Secure Enterprise RAG** on Azure AI Search
-🔨 **FastAPI** services for AI workloads
-🔨 **AKS platform hardening**
-📚 Studying for **Terraform Associate** and **AI-103**
+**📊 Project onboarding platform**<br/>
+Built with Power Apps, SharePoint, Power Automate and Power BI. Now the transformation team's main onboarding tool, with **40+ projects** onboarded.
 
 </td>
-<td valign="top">
+<td width="50%" valign="top">
 
-### 🎯 Focus Areas
-
-🤖 Agentic AI · RAG · MCP tool-calling
-☁️ Azure · AKS · Entra ID · RBAC
-⚙️ Automation · IaC · DevOps
-🏢 Copilot Studio · Power Platform
+**☁️ Migration and storage**<br/>
+Migrated on-premises OneDrive for Business sites to Microsoft 365 for **5,000+ users**, and assessed **10TB+** across 2 NetApp clusters with PowerShell and Power BI.
 
 </td>
 </tr>
 </table>
 
-<br/>
+---
 
-<!-- ═══════════════════════ IMPACT ═══════════════════════ -->
-<h2 align="center">📊 Impact in Numbers</h2>
+## 🚀 Featured projects
 
-<table width="100%">
-<tr align="center">
-<td width="16%"><h2>5,000+</h2><b>Users</b><br/><sub>OneDrive migrated</sub></td>
-<td width="16%"><h2>132</h2><b>Power Apps</b><br/><sub>migrated</sub></td>
-<td width="16%"><h2>50+</h2><b>Automate Flows</b><br/><sub>migrated</sub></td>
-<td width="16%"><h2>20+</h2><b>Projects</b><br/><sub>tracked in Transcend</sub></td>
-<td width="16%"><h2>4</h2><b>Tenants</b><br/><sub>served by my AI agents</sub></td>
-<td width="16%"><h2>8</h2><b>AI Agents</b><br/><sub>in the InfraGenie swarm</sub></td>
-</tr>
-</table>
-
-<br/>
-
-<!-- ═══════════════════════ FEATURED PROJECTS ═══════════════════════ -->
-<h2 align="center">🚀 Featured Projects</h2>
-
-<table width="100%">
-<tr>
-<td colspan="2" valign="top">
-
-## 🤖 InfraGenie: AIOps Platform for Azure
-<sub>⭐ Flagship · 🟢 Live</sub>
-
-An AI-first AIOps platform: **a swarm of 8 specialized agents** (provisioning, observability, troubleshooting, cost, policy, reporting, ITSM, support) behind **one natural-language entry point**.
-
-<a href="https://infragenie-ai.vercel.app/"><img src="https://img.shields.io/badge/🚀_Live_Demo-00C853?style=for-the-badge" alt="Live Demo"/></a>
-<a href="https://github.com/HP04Harsh/infragenie-aiops"><img src="https://img.shields.io/badge/📦_Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code"/></a>
-<a href="https://huggingface.co/HarshG05/InfraGenie-Azure-Expert"><img src="https://img.shields.io/badge/🤗_Fine--tuned_Model-FFD21E?style=for-the-badge&logoColor=black" alt="Model"/></a>
-
-</td>
-</tr>
+<table>
 <tr>
 <td width="50%" valign="top">
 
-**🎯 What makes it different**
+### 🧞 InfraGenie
+**Multi-agent assistant for Azure operations.** One router agent and eight specialist agents behind one plain-English chat. Shows cost estimates and policy checks before any change, and raises ServiceNow tickets with root-cause reports.
 
-- 💬 Plain-English requests become **Terraform plans with cost estimates**
-- 🛡️ **Guardrails before apply**: every plan passes a policy check
-- 🧾 Honest failures: returns **409** when no Azure credentials exist, instead of faking success
-- 🔧 **24×7 monitoring agent** remediates failures autonomously
-- 🎫 Logs **ServiceNow** tickets with root-cause reports
-- 🧠 Model layer runs a **fine-tuned Qwen** model published on HuggingFace
+`Python` `FastAPI` `React` `MongoDB` `Docker` `Terraform`
+
+[🔗 Live demo](https://infragenie-ai.vercel.app) · [💻 Source](https://github.com/HP04Harsh/infragenie-aiops)
 
 </td>
 <td width="50%" valign="top">
 
-**🛠️ Tech Stack**
+### 🔎 Smart Search & Analyzer
+**AI assistant for documents and images.** Ask questions about PDF, DOCX and images, including webcam photos. Users bring their own API key, so no shared key is stored.
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white"/>
-<img src="https://img.shields.io/badge/ServiceNow-81B5A1?style=flat-square&logo=servicenow&logoColor=white"/>
-<img src="https://img.shields.io/badge/Qwen_(fine--tuned)-FFD21E?style=flat-square&logoColor=black"/>
+`JavaScript` `Vite` `Python` `Groq API`
 
-**🧩 Agent Architecture**
-
-```mermaid
-flowchart LR
-    A["💬 Plain-English request"] --> B{{"🧠 Orchestrator"}}
-    B --> C["🏗️ Provisioning"]
-    B --> D["📈 Observability"]
-    B --> E["🔧 Troubleshooting"]
-    B --> F["💰 Cost"]
-    B --> G["🛡️ Policy"]
-    B --> H["📊 Reporting"]
-    B --> I["🎫 ITSM"]
-    B --> J["🙋 Support"]
-    C --> K["📝 Terraform plan + cost"]
-    K --> L{"Policy check"}
-    L -- "✅ pass" --> M["🚀 Apply"]
-    L -- "❌ fail" --> N["⛔ Blocked"]
-```
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-## 🔍 Smart Search & Analyzer: Groq AI Assistant
-
-Multi-modal AI chat on **Groq Llama3-8B** with automatic timestamp-based session management. It analyzes **PDFs, DOCX and images**, and can describe a **live webcam capture** in real time. Chat history persists per session, so you can revisit earlier document Q&A without re-uploading files.
-
-<a href="https://smart-search-analyzer.vercel.app/"><img src="https://img.shields.io/badge/🚀_Live_Demo-00C853?style=for-the-badge" alt="Live Demo"/></a>
-<a href="https://github.com/HP04Harsh/Smart-Search-Analyzer"><img src="https://img.shields.io/badge/📦_Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code"/></a>
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
-<img src="https://img.shields.io/badge/Groq-F55036?style=flat-square"/>
-<img src="https://img.shields.io/badge/Llama_3-0467DF?style=flat-square&logo=meta&logoColor=white"/>
-<img src="https://img.shields.io/badge/PyMuPDF-009688?style=flat-square"/>
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/>
+[🔗 Live demo](https://smart-search-analyzer.vercel.app) · [💻 Source](https://github.com/HP04Harsh/Smart-Search-Analyzer)
 
 </td>
 </tr>
 </table>
 
-<br/>
+**Cloud and Kubernetes projects**
 
-<h3 align="center">☁️ Cloud & DevOps Labs</h3>
+| Project | What it shows |
+|---|---|
+| [azure-multi-region-dr-terraform](https://github.com/HP04Harsh/azure-multi-region-dr-terraform) | Two-region Azure disaster recovery with VM Scale Sets, Azure SQL geo-replication and Traffic Manager, all in Terraform |
+| [k8s-sec-observability](https://github.com/HP04Harsh/k8s-sec-observability) | AKS with Terraform, Kyverno security policies, Istio, OpenTelemetry, Jaeger and Grafana |
+| [KubeScale-Ops](https://github.com/HP04Harsh/KubeScale-Ops) | Kubernetes cost tracking on a KinD cluster with Kubecost, Prometheus and Grafana |
+| [Azure-Devops-Pipeline](https://github.com/HP04Harsh/Azure-Devops-Pipeline) | Terraform plan and apply through an Azure DevOps pipeline with remote state |
 
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
+---
 
-#### 🛡️ [Azure Multi-Region DR](https://github.com/HP04Harsh/azure-multi-region-dr-terraform)
-Two-region disaster recovery (Central India + South India) with VM Scale Sets, Azure SQL and Traffic Manager, all in Terraform.
+## 🏅 Certifications
 
-<img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white"/>
-<img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square"/>
-<img src="https://img.shields.io/badge/Azure_SQL-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white"/>
+<p align="center">
+<img src="https://img.shields.io/badge/AZ--104-Azure%20Administrator%20Associate-0284C7?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="AZ-104"/>
+<img src="https://img.shields.io/badge/AZ--900-Azure%20Fundamentals-38BDF8?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="AZ-900"/>
+</p>
 
-</td>
-<td width="50%" valign="top">
+---
 
-#### ⚙️ [KubeScale-Ops](https://github.com/HP04Harsh/KubeScale-Ops)
-AKS governance and FinOps: Kubecost + Prometheus cost tracking, Argo CD GitOps and platform guardrails.
-
-<img src="https://img.shields.io/badge/AKS-326CE5?style=flat-square&logo=kubernetes&logoColor=white"/>
-<img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white"/>
-<img src="https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white"/>
-<img src="https://img.shields.io/badge/Argo_CD-EF7B4D?style=flat-square&logo=argo&logoColor=white"/>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-#### 🔐 [k8s-sec-observability](https://github.com/HP04Harsh/k8s-sec-observability)
-Kubernetes security lab: Kyverno policies, Grafana dashboards and Terraform automation.
-
-<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white"/>
-<img src="https://img.shields.io/badge/Kyverno-FF9E1B?style=flat-square"/>
-<img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white"/>
-
-</td>
-<td width="50%" valign="top">
-
-#### 🔄 [Azure DevOps Pipeline](https://github.com/HP04Harsh/Azure-Devops-Pipeline)
-CI/CD framework: Terraform IaC with Azure DevOps release pipelines and governance.
-
-<img src="https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white"/>
-<img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white"/>
-
-</td>
-</tr>
-</table>
+## 📈 GitHub stats
 
 <div align="center">
 
-**[→ Browse all repositories](https://github.com/HP04Harsh?tab=repositories)**
-
-</div>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=HP04Harsh&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=0284C7&icon_color=38BDF8&text_color=334155&ring_color=38BDF8" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HP04Harsh&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=0284C7&text_color=334155" alt="Top languages" />
 
 <br/>
 
-<!-- ═══════════════════════ EXPERIENCE ═══════════════════════ -->
-<h2 align="center">💼 Experience</h2>
+<img src="https://streak-stats.demolab.com?user=HP04Harsh&hide_border=true&background=FFFFFF&ring=38BDF8&fire=0284C7&currStreakLabel=0284C7&sideLabels=334155&currStreakNum=0C4A6E&sideNums=0C4A6E&dates=64748B" alt="Contribution streak" />
+
+</div>
+
+---
 
 <div align="center">
 
-**Software Engineer · Hexaware Technologies Ltd.** · Chennai, India · *Jul 2024 – Present*
+### Hiring an Applied AI Engineer? Let's talk.
+
+<a href="https://harsh-pardhi.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0C4A6E?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://linkedin.com/in/harsh-pardhi"><img src="https://img.shields.io/badge/LinkedIn-0284C7?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:harshpardhi477@gmail.com"><img src="https://img.shields.io/badge/Email-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://harsh-pardhi.vercel.app/Harsh_Pardhi_Resume.pdf"><img src="https://img.shields.io/badge/Resume-38BDF8?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume"/></a>
 
 </div>
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top">
-
-#### 🤖 Production Copilot Agents
-Own **two Copilot Studio agents** (L1 support + PMO) grounded in SharePoint knowledge, with automated ticket creation and live migration dashboards, serving **four merging tenants**.
-
-</td>
-<td width="33%" valign="top">
-
-#### 📊 Transcend
-Built a **Power App** with an embedded **Copilot Studio agent** and **Power BI** dashboard. It is now the transformation team's **primary project tracker** across 20+ active projects.
-
-</td>
-<td width="33%" valign="top">
-
-#### 🏗️ Terraform Landing Zone
-Built a landing zone with **remote state and locking** as a client PoC, enabling repeatable, auditable infrastructure provisioning.
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-#### 📦 Migration at Scale
-OneDrive for **5,000+ users**, **132 Power Apps**, **50+ Power Automate flows**, plus a **StorageX Analytics** engagement across 9 storage VMs. This earned **formal client appreciation**.
-
-</td>
-<td valign="top">
-
-#### 🔐 Security & Compliance
-Partnered with security teams to apply **RBAC and least-privilege access reviews** across every migrated Microsoft 365 tenant before go-live sign-off.
-
-</td>
-<td valign="top">
-
-#### 📘 Runbooks & Playbooks
-Authored **incident runbooks and escalation playbooks** for the L1 support agent, reducing repeat manual triage on common migration tickets.
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-<!-- ═══════════════════════ TECH STACK ═══════════════════════ -->
-<h2 align="center">🛠️ Tech Stack</h2>
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=py,fastapi,react,ts,azure,kubernetes,terraform,docker,powershell,bash,githubactions,prometheus,grafana,git,vercel&perline=15" alt="Skills"/>
-
-</div>
-
-<br/>
-
-<table width="100%">
-<tr>
-<td width="24%"><b>🤖 GenAI & Agentic AI</b></td>
-<td>
-
-<img src="https://img.shields.io/badge/Azure_OpenAI-0078D4?style=flat-square&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
-<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square"/>
-<img src="https://img.shields.io/badge/MCP-000000?style=flat-square"/>
-<img src="https://img.shields.io/badge/RAG-3CB371?style=flat-square"/>
-<img src="https://img.shields.io/badge/Copilot_Studio-742774?style=flat-square"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/>
-
-</td>
-</tr>
-<tr>
-<td><b>☁️ Cloud & AI Platform</b></td>
-<td>
-
-<img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square"/>
-<img src="https://img.shields.io/badge/AKS-326CE5?style=flat-square&logo=kubernetes&logoColor=white"/>
-<img src="https://img.shields.io/badge/Azure_AI-0078D4?style=flat-square"/>
-<img src="https://img.shields.io/badge/Key_Vault-0078D4?style=flat-square"/>
-<img src="https://img.shields.io/badge/Entra_ID-0078D4?style=flat-square"/>
-<img src="https://img.shields.io/badge/RBAC-2D3561?style=flat-square"/>
-
-</td>
-</tr>
-<tr>
-<td><b>⚙️ Engineering & DevOps</b></td>
-<td>
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white"/>
-<img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white"/>
-<img src="https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white"/>
-<img src="https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white"/>
-<img src="https://img.shields.io/badge/Argo_CD-EF7B4D?style=flat-square&logo=argo&logoColor=white"/>
-
-</td>
-</tr>
-<tr>
-<td><b>🏢 Enterprise Automation</b></td>
-<td>
-
-<img src="https://img.shields.io/badge/Power_Apps-742774?style=flat-square&logo=powerapps&logoColor=white"/>
-<img src="https://img.shields.io/badge/Power_Automate-0066FF?style=flat-square&logo=powerautomate&logoColor=white"/>
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
-<img src="https://img.shields.io/badge/SharePoint-038387?style=flat-square&logo=microsoftsharepoint&logoColor=white"/>
-<img src="https://img.shields.io/badge/Microsoft_Graph-0078D4?style=flat-square"/>
-
-</td>
-</tr>
-<tr>
-<td><b>📊 Observability</b></td>
-<td>
-
-<img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white"/>
-<img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white"/>
-<img src="https://img.shields.io/badge/Kubecost-27AE60?style=flat-square"/>
-<img src="https://img.shields.io/badge/Kyverno-FF9E1B?style=flat-square"/>
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-<!-- ═══════════════════════ ACHIEVEMENTS ═══════════════════════ -->
-<h2 align="center">🏆 Achievements</h2>
-
-<table width="100%">
-<tr>
-<td width="33%" valign="top">
-
-#### 🥇 Formal Client Appreciation
-Recognised for enterprise-scale M365 migration plus the StorageX Analytics engagement.
-
-</td>
-<td width="33%" valign="top">
-
-#### 🚀 AI Agents in Production
-Shipped Copilot Studio agents into live enterprise environments across 4 tenants.
-
-</td>
-<td width="33%" valign="top">
-
-#### 🤗 Published Fine-Tuned Model
-[InfraGenie-Azure-Expert](https://huggingface.co/HarshG05/InfraGenie-Azure-Expert): a Qwen model fine-tuned for Azure ops, on HuggingFace.
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-#### 📦 5,000+ Users Migrated
-OneDrive migration with RBAC and least-privilege reviews before every go-live.
-
-</td>
-<td valign="top">
-
-#### 🧠 8-Agent AIOps Swarm
-Designed and shipped InfraGenie, live and open-source, with policy-gated Terraform applies.
-
-</td>
-<td valign="top">
-
-#### 🎓 Academic
-BCA with **CGPA 8.90 / 10**, now pursuing an MCA (2025 – 2028).
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-<h3 align="center">📜 Certifications</h3>
-
-<table width="100%">
-<tr align="center">
-<td width="25%">
-<img src="https://img.shields.io/badge/AZ--900-0078D4?style=for-the-badge" alt="AZ-900"/>
-<br/><b>Azure Fundamentals</b><br/>✅ Certified · Mar 2025
-</td>
-<td width="25%">
-<img src="https://img.shields.io/badge/AZ--104-0078D4?style=for-the-badge" alt="AZ-104"/>
-<br/><b>Azure Administrator Associate</b><br/>✅ Certified · Oct 2025
-</td>
-<td width="25%">
-<img src="https://img.shields.io/badge/Terraform_Associate-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform"/>
-<br/><b>HashiCorp (004)</b><br/>🗓️ Scheduled
-</td>
-<td width="25%">
-<img src="https://img.shields.io/badge/AI--103-0078D4?style=for-the-badge" alt="AI-103"/>
-<br/><b>Azure AI Apps & Agents Developer</b><br/>🗓️ Scheduled
-</td>
-</tr>
-</table>
-
-<br/>
-
-<!-- ═══════════════════════ GITHUB ANALYTICS ═══════════════════════ -->
-<h2 align="center">📈 GitHub Analytics</h2>
-
-<div align="center">
-
-<a href="https://github.com/HP04Harsh">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=HP04Harsh&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&bg_color=0D1117"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=HP04Harsh&show_icons=true&theme=default&hide_border=true&count_private=true&include_all_commits=true&icon_color=0A66C2&title_color=0F172A"/>
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=HP04Harsh&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub Stats"/>
-</picture>
-</a>
-<a href="https://github.com/HP04Harsh">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=HP04Harsh&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=HP04Harsh&layout=compact&theme=default&hide_border=true&title_color=0F172A"/>
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HP04Harsh&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
-</picture>
-</a>
-
-<br/>
-
-<a href="https://github.com/HP04Harsh">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=HP04Harsh&theme=tokyonight&hide_border=true&background=0D1117"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=HP04Harsh&theme=default&hide_border=true"/>
-  <img src="https://streak-stats.demolab.com/?user=HP04Harsh&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-</picture>
-</a>
-
-<br/><br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=HP04Harsh&theme=tokyo-night&hide_border=true&bg_color=0D1117&area=true"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=HP04Harsh&theme=github-light&hide_border=true&area=true"/>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=HP04Harsh&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph" width="100%"/>
-</picture>
-
-</div>
-
-<br/>
-
-<!-- ═══════════════════════ CONNECT ═══════════════════════ -->
-<h2 align="center">📫 Let's Connect</h2>
-
-<div align="center">
-
-Hiring for **Applied AI / GenAI / Agentic AI** roles? I'd love to talk.
-
-<a href="https://harsh-pardhi.vercel.app"><img src="https://img.shields.io/badge/🌐_Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-<a href="https://linkedin.com/in/harsh-pardhi"><img src="https://img.shields.io/badge/💼_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:harshpardhi477@gmail.com"><img src="https://img.shields.io/badge/📧_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://harsh-pardhi.vercel.app/Harsh_Pardhi_Resume.pdf"><img src="https://img.shields.io/badge/📄_Resume-4285F4?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume"/></a>
-
-<a href="https://medium.com/@harshpardhi477"><img src="https://img.shields.io/badge/Medium-000000?style=flat-square&logo=medium&logoColor=white" alt="Medium"/></a>
-<a href="https://leetcode.com/u/harsh_pardhi/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode"/></a>
-<a href="https://www.hackerrank.com/profile/harshpardhi477"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=flat-square&logo=hackerrank&logoColor=white" alt="HackerRank"/></a>
-<a href="https://huggingface.co/HarshG05"><img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="HuggingFace"/></a>
-
-<br/><br/>
-
-### ✨ *Automate the manual parts. Build agents that scale.* ✨
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20,24&height=140&section=footer" width="100%" alt="Footer"/>
-
-</div>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,100:F0F9FF&height=110&section=footer" alt="footer" />
