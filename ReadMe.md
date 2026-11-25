@@ -1,15 +1,15 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:F0F9FF,45:BAE6FD,100:38BDF8&height=220&section=header&text=Harsh%20Pardhi&fontSize=60&fontColor=0C4A6E&fontAlignY=36&desc=Applied%20AI%20Engineer&descSize=24&descColor=0369A1&descAlignY=58&animation=fadeIn" alt="Harsh Pardhi, Applied AI Engineer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,40:6D28D9,100:A855F7&height=220&section=header&text=Harsh%20Pardhi&fontSize=60&fontColor=F5F3FF&fontAlignY=36&desc=Applied%20AI%20Engineer&descSize=24&descColor=E9D5FF&descAlignY=58&animation=fadeIn" alt="Harsh Pardhi, Applied AI Engineer" />
 
 <div align="center">
 
-<a href="https://harsh-pardhi.vercel.app"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3200&pause=900&color=0284C7&center=true&vCenter=true&width=780&lines=I+build+AI+assistants+that+people+can+trust;RAG+%C2%B7+AI+agents+%C2%B7+Azure+OpenAI+%C2%B7+LangGraph;Software+Engineer+at+Hexaware+Technologies;Open+to+Applied+AI+Engineer+roles" alt="Typing intro" /></a>
+<a href="https://harsh-pardhi.vercel.app"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3200&pause=900&color=A855F7&center=true&vCenter=true&width=780&lines=I+build+AI+assistants+that+people+can+trust;RAG+%C2%B7+AI+agents+%C2%B7+Qdrant+%C2%B7+LangGraph+%C2%B7+Azure+OpenAI;Software+Engineer+at+Hexaware+Technologies;Open+to+Applied+AI+Engineer+roles" alt="Typing intro" /></a>
 
 <br/><br/>
 
-<a href="https://harsh-pardhi.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0C4A6E?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-<a href="https://linkedin.com/in/harsh-pardhi"><img src="https://img.shields.io/badge/LinkedIn-0284C7?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:harshpardhi477@gmail.com"><img src="https://img.shields.io/badge/Email-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://harsh-pardhi.vercel.app/Harsh_Pardhi_Resume.pdf"><img src="https://img.shields.io/badge/Resume-38BDF8?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume"/></a>
+<a href="https://harsh-pardhi.vercel.app"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://linkedin.com/in/harsh-pardhi"><img src="https://img.shields.io/badge/LinkedIn-9333EA?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:harshpardhi477@gmail.com"><img src="https://img.shields.io/badge/Email-EC4899?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://harsh-pardhi.vercel.app/Harsh_Pardhi_Resume.pdf"><img src="https://img.shields.io/badge/Resume-A855F7?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume"/></a>
 
 <br/>
 
@@ -32,7 +32,7 @@
 
 ## 👋 About
 
-I am a Software Engineer at Hexaware Technologies. I build AI assistants, RAG applications and agents on Azure and Microsoft 365, and I add the checks that make them safe to use: source citations, human approval, guardrails and evaluation.
+I am a Software Engineer at Hexaware Technologies. I build AI assistants, RAG applications and agents on Azure and Microsoft 365, and I design them so people can check the answer and approve the change: retrieval from approved sources, and cost and policy checks before any action.
 
 ---
 
@@ -40,53 +40,52 @@ I am a Software Engineer at Hexaware Technologies. I build AI assistants, RAG ap
 
 <h4 align="center">AI and LLMs</h4>
 <p align="center">
-<img src="https://img.shields.io/badge/RAG-0284C7?style=for-the-badge&logo=openai&logoColor=white" alt="RAG"/>
-<img src="https://img.shields.io/badge/AI%20Agents-0284C7?style=for-the-badge" alt="AI Agents"/>
-<img src="https://img.shields.io/badge/Prompt%20Engineering-0284C7?style=for-the-badge" alt="Prompt Engineering"/>
-<img src="https://img.shields.io/badge/Azure%20OpenAI-0284C7?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure OpenAI"/>
-<img src="https://img.shields.io/badge/Azure%20AI%20Foundry-0284C7?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure AI Foundry"/>
-<img src="https://img.shields.io/badge/Azure%20AI%20Search-0284C7?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure AI Search"/>
-<img src="https://img.shields.io/badge/Copilot%20Studio-0284C7?style=for-the-badge&logo=microsoft&logoColor=white" alt="Copilot Studio"/>
-<img src="https://img.shields.io/badge/MCP-0284C7?style=for-the-badge" alt="MCP"/>
+<img src="https://img.shields.io/badge/RAG-7C3AED?style=for-the-badge&logo=openai&logoColor=white" alt="RAG"/>
+<img src="https://img.shields.io/badge/AI%20Agents-7C3AED?style=for-the-badge" alt="AI Agents"/>
+<img src="https://img.shields.io/badge/Prompt%20Engineering-7C3AED?style=for-the-badge" alt="Prompt Engineering"/>
+<img src="https://img.shields.io/badge/Azure%20OpenAI-7C3AED?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure OpenAI"/>
+<img src="https://img.shields.io/badge/Azure%20AI%20Foundry-7C3AED?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure AI Foundry"/>
+<img src="https://img.shields.io/badge/Azure%20AI%20Search-7C3AED?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure AI Search"/>
+<img src="https://img.shields.io/badge/Copilot%20Studio-7C3AED?style=for-the-badge&logo=microsoft&logoColor=white" alt="Copilot Studio"/>
+<img src="https://img.shields.io/badge/MCP-7C3AED?style=for-the-badge" alt="MCP"/>
 </p>
 
-<h4 align="center">Frameworks and evaluation</h4>
+<h4 align="center">Frameworks and vector search</h4>
 <p align="center">
-<img src="https://img.shields.io/badge/LangChain-0EA5E9?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"/>
-<img src="https://img.shields.io/badge/LangGraph-0EA5E9?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph"/>
-<img src="https://img.shields.io/badge/LangSmith-0EA5E9?style=for-the-badge&logo=langchain&logoColor=white" alt="LangSmith"/>
-<img src="https://img.shields.io/badge/Langfuse-0EA5E9?style=for-the-badge" alt="Langfuse"/>
-<img src="https://img.shields.io/badge/RAGAS-0EA5E9?style=for-the-badge" alt="RAGAS"/>
-<img src="https://img.shields.io/badge/Guardrails-0EA5E9?style=for-the-badge" alt="Guardrails"/>
+<img src="https://img.shields.io/badge/LangChain-9333EA?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"/>
+<img src="https://img.shields.io/badge/LangGraph-9333EA?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph"/>
+<img src="https://img.shields.io/badge/LangSmith-9333EA?style=for-the-badge&logo=langchain&logoColor=white" alt="LangSmith"/>
+<img src="https://img.shields.io/badge/Qdrant-9333EA?style=for-the-badge&logo=qdrant&logoColor=white" alt="Qdrant"/>
+<img src="https://img.shields.io/badge/Groq-9333EA?style=for-the-badge" alt="Groq"/>
 </p>
 
 <h4 align="center">Code</h4>
 <p align="center">
-<img src="https://img.shields.io/badge/Python-38BDF8?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-<img src="https://img.shields.io/badge/FastAPI-38BDF8?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
-<img src="https://img.shields.io/badge/Bash-38BDF8?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash"/>
-<img src="https://img.shields.io/badge/PowerShell-38BDF8?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell"/>
-<img src="https://img.shields.io/badge/Git-38BDF8?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-<img src="https://img.shields.io/badge/GitHub-38BDF8?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+<img src="https://img.shields.io/badge/Python-A855F7?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/FastAPI-A855F7?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
+<img src="https://img.shields.io/badge/MongoDB-A855F7?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
+<img src="https://img.shields.io/badge/Bash-A855F7?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash"/>
+<img src="https://img.shields.io/badge/PowerShell-A855F7?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell"/>
+<img src="https://img.shields.io/badge/Git-A855F7?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+<img src="https://img.shields.io/badge/GitHub-A855F7?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </p>
 
 <h4 align="center">Cloud and DevOps</h4>
 <p align="center">
-<img src="https://img.shields.io/badge/Azure-0EA5E9?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure"/>
-<img src="https://img.shields.io/badge/Docker-0EA5E9?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-<img src="https://img.shields.io/badge/Kubernetes-0EA5E9?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes"/>
-<img src="https://img.shields.io/badge/Terraform-0EA5E9?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform"/>
-<img src="https://img.shields.io/badge/Azure%20DevOps-0EA5E9?style=for-the-badge&logo=azuredevops&logoColor=white" alt="Azure DevOps"/>
-<img src="https://img.shields.io/badge/Linux-0EA5E9?style=for-the-badge&logo=linux&logoColor=white" alt="Linux"/>
+<img src="https://img.shields.io/badge/Azure-C026D3?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure"/>
+<img src="https://img.shields.io/badge/Docker-C026D3?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+<img src="https://img.shields.io/badge/Kubernetes-C026D3?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes"/>
+<img src="https://img.shields.io/badge/Terraform-C026D3?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform"/>
+<img src="https://img.shields.io/badge/Azure%20DevOps-C026D3?style=for-the-badge&logo=azuredevops&logoColor=white" alt="Azure DevOps"/>
+<img src="https://img.shields.io/badge/Linux-C026D3?style=for-the-badge&logo=linux&logoColor=white" alt="Linux"/>
 </p>
 
 <h4 align="center">Microsoft 365 and Power Platform</h4>
 <p align="center">
-<img src="https://img.shields.io/badge/Power%20Automate-0284C7?style=for-the-badge&logo=powerautomate&logoColor=white" alt="Power Automate"/>
-<img src="https://img.shields.io/badge/Power%20Apps-0284C7?style=for-the-badge&logo=powerapps&logoColor=white" alt="Power Apps"/>
-<img src="https://img.shields.io/badge/Power%20BI-0284C7?style=for-the-badge&logo=powerbi&logoColor=white" alt="Power BI"/>
-<img src="https://img.shields.io/badge/SharePoint-0284C7?style=for-the-badge&logo=microsoftsharepoint&logoColor=white" alt="SharePoint"/>
-<img src="https://img.shields.io/badge/ShareGate-0284C7?style=for-the-badge" alt="ShareGate"/>
+<img src="https://img.shields.io/badge/Power%20Automate-EC4899?style=for-the-badge&logo=powerautomate&logoColor=white" alt="Power Automate"/>
+<img src="https://img.shields.io/badge/Power%20Apps-EC4899?style=for-the-badge&logo=powerapps&logoColor=white" alt="Power Apps"/>
+<img src="https://img.shields.io/badge/Power%20BI-EC4899?style=for-the-badge&logo=powerbi&logoColor=white" alt="Power BI"/>
+<img src="https://img.shields.io/badge/SharePoint-EC4899?style=for-the-badge&logo=microsoftsharepoint&logoColor=white" alt="SharePoint"/>
 </p>
 
 ---
@@ -142,6 +141,18 @@ Migrated on-premises OneDrive for Business sites to Microsoft 365 for **5,000+ u
 </td>
 <td width="50%" valign="top">
 
+### 📄 PDF RAG API
+**Question answering over PDFs.** Documents are split into chunks, embedded with sentence-transformers and stored in Qdrant. The closest chunks go to a Groq-hosted LLM, and a Redis Queue worker handles requests in the background.
+
+`Python` `FastAPI` `Qdrant` `Groq` `LangChain` `Redis` `Docker`
+
+[💻 Source](https://github.com/HP04Harsh/qdrant-groq-rag-api)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### 🔎 Smart Search & Analyzer
 **AI assistant for documents and images.** Ask questions about PDF, DOCX and images, including webcam photos. Users bring their own API key, so no shared key is stored.
 
@@ -150,13 +161,24 @@ Migrated on-premises OneDrive for Business sites to Microsoft 365 for **5,000+ u
 [🔗 Live demo](https://smart-search-analyzer.vercel.app) · [💻 Source](https://github.com/HP04Harsh/Smart-Search-Analyzer)
 
 </td>
+<td width="50%" valign="top">
+
+### 🕸️ LangGraph Workflows
+**Graph-based chat workflows with Groq models.** Sequential graphs, conditional routing between models, and chat state saved and resumed from MongoDB by thread ID.
+
+`Python` `LangGraph` `Groq` `MongoDB` `Docker`
+
+[💻 Source](https://github.com/HP04Harsh/langgraph-workflows-lab)
+
+</td>
 </tr>
 </table>
 
-**Cloud and Kubernetes projects**
+**More projects**
 
 | Project | What it shows |
 |---|---|
+| [FastAPI-Projects](https://github.com/HP04Harsh/FastAPI-Projects) | 13 FastAPI services: CRUD with SQLite and SQLModel, API-key protected writes, MongoDB with Groq contract analysis, and a Qdrant RAG endpoint |
 | [azure-multi-region-dr-terraform](https://github.com/HP04Harsh/azure-multi-region-dr-terraform) | Two-region Azure disaster recovery with VM Scale Sets, Azure SQL geo-replication and Traffic Manager, all in Terraform |
 | [k8s-sec-observability](https://github.com/HP04Harsh/k8s-sec-observability) | AKS with Terraform, Kyverno security policies, Istio, OpenTelemetry, Jaeger and Grafana |
 | [KubeScale-Ops](https://github.com/HP04Harsh/KubeScale-Ops) | Kubernetes cost tracking on a KinD cluster with Kubecost, Prometheus and Grafana |
@@ -167,8 +189,8 @@ Migrated on-premises OneDrive for Business sites to Microsoft 365 for **5,000+ u
 ## 🏅 Certifications
 
 <p align="center">
-<img src="https://img.shields.io/badge/AZ--104-Azure%20Administrator%20Associate-0284C7?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="AZ-104"/>
-<img src="https://img.shields.io/badge/AZ--900-Azure%20Fundamentals-38BDF8?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="AZ-900"/>
+<img src="https://img.shields.io/badge/AZ--104-Azure%20Administrator%20Associate-7C3AED?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="AZ-104"/>
+<img src="https://img.shields.io/badge/AZ--900-Azure%20Fundamentals-A855F7?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="AZ-900"/>
 </p>
 
 ---
@@ -177,12 +199,12 @@ Migrated on-premises OneDrive for Business sites to Microsoft 365 for **5,000+ u
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=HP04Harsh&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=0284C7&icon_color=38BDF8&text_color=334155&ring_color=38BDF8" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HP04Harsh&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=0284C7&text_color=334155" alt="Top languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=HP04Harsh&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=EC4899&text_color=C9D1D9&ring_color=A855F7" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HP04Harsh&layout=compact&hide_border=true&bg_color=0D1117&title_color=A855F7&text_color=C9D1D9" alt="Top languages" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=HP04Harsh&hide_border=true&background=FFFFFF&ring=38BDF8&fire=0284C7&currStreakLabel=0284C7&sideLabels=334155&currStreakNum=0C4A6E&sideNums=0C4A6E&dates=64748B" alt="Contribution streak" />
+<img src="https://streak-stats.demolab.com?user=HP04Harsh&hide_border=true&background=0D1117&ring=A855F7&fire=EC4899&currStreakLabel=A855F7&sideLabels=C9D1D9&currStreakNum=F5F3FF&sideNums=F5F3FF&dates=8B949E" alt="Contribution streak" />
 
 </div>
 
@@ -192,11 +214,11 @@ Migrated on-premises OneDrive for Business sites to Microsoft 365 for **5,000+ u
 
 ### Hiring an Applied AI Engineer? Let's talk.
 
-<a href="https://harsh-pardhi.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0C4A6E?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-<a href="https://linkedin.com/in/harsh-pardhi"><img src="https://img.shields.io/badge/LinkedIn-0284C7?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:harshpardhi477@gmail.com"><img src="https://img.shields.io/badge/Email-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://harsh-pardhi.vercel.app/Harsh_Pardhi_Resume.pdf"><img src="https://img.shields.io/badge/Resume-38BDF8?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume"/></a>
+<a href="https://harsh-pardhi.vercel.app"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://linkedin.com/in/harsh-pardhi"><img src="https://img.shields.io/badge/LinkedIn-9333EA?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:harshpardhi477@gmail.com"><img src="https://img.shields.io/badge/Email-EC4899?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://harsh-pardhi.vercel.app/Harsh_Pardhi_Resume.pdf"><img src="https://img.shields.io/badge/Resume-A855F7?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume"/></a>
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,100:F0F9FF&height=110&section=footer" alt="footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:A855F7,100:0D1117&height=110&section=footer" alt="footer" />
