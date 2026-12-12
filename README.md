@@ -8,12 +8,13 @@
   <img src="assets/hero-dark.svg" width="100%" alt="Harsh Pardhi, Applied AI Engineer">
 </picture>
 
-<a href="https://harsh-pardhi.vercel.app"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-<a href="https://linkedin.com/in/harsh-pardhi"><img src="https://img.shields.io/badge/LinkedIn-9333EA?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:harshpardhi477@gmail.com"><img src="https://img.shields.io/badge/Email-EC4899?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://harsh-pardhi.vercel.app/Harsh_Pardhi_Resume.pdf"><img src="https://img.shields.io/badge/Resume-A855F7?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume"/></a>
-<a href="https://hp04harsh.github.io/HP04Harsh/"><img src="https://img.shields.io/badge/Dark%20%2F%20Light%20Hub-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="Interactive hub with theme toggle"/></a>
-<img src="https://komarev.com/ghpvc/?username=HP04Harsh&label=Profile%20views&color=7C3AED&style=for-the-badge" alt="Profile views"/>
+<p>
+<a href="https://github.com/HP04Harsh/HP04Harsh/raw/main/Harsh_Pardhi_Resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-resume-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-resume-light.svg"><img src="assets/btn-resume-dark.svg" height="44" alt="Download Resume"></picture></a>
+<a href="https://harsh-pardhi.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-portfolio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-portfolio-light.svg"><img src="assets/btn-portfolio-dark.svg" height="44" alt="Portfolio"></picture></a>
+<a href="https://linkedin.com/in/harsh-pardhi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-linkedin-light.svg"><img src="assets/btn-linkedin-dark.svg" height="44" alt="LinkedIn"></picture></a>
+<a href="https://github.com/HP04Harsh"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-github-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-github-light.svg"><img src="assets/btn-github-dark.svg" height="44" alt="GitHub"></picture></a>
+<a href="mailto:harshpardhi477@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-email-light.svg"><img src="assets/btn-email-dark.svg" height="44" alt="Email"></picture></a>
+</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
@@ -118,10 +119,6 @@ retrieve from approved sources  →  show cost + policy checks  →  human appro
   <source media="(prefers-color-scheme: light)" srcset="assets/certs-light.svg">
   <img src="assets/certs-dark.svg" width="100%" alt="Certifications">
 </picture>
-
-</div>
-
-<div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/cta-dark.svg">
