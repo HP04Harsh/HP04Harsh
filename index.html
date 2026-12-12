@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Harsh Pardhi | Applied AI Engineer</title>
+<meta name="description" content="Harsh Pardhi, Applied AI Engineer. RAG, AI agents, Azure and Microsoft 365.">
+<style>
+:root{--bg:#0a0a0f;--panel:#12121a;--panel2:#171722;--border:#272735;--text:#f4f4f8;--muted:#9a9ab0;--acc:#a855f7;--acc2:#6d28d9;--chip:#1c1c2b;--shadow:0 10px 30px rgba(0,0,0,.35)}
+:root[data-theme="light"]{--bg:#f6f7fb;--panel:#ffffff;--panel2:#f3f0ff;--border:#e2e2ec;--text:#1a1a24;--muted:#5f5f75;--acc:#7c3aed;--acc2:#a855f7;--chip:#f1eaff;--shadow:0 10px 30px rgba(60,40,120,.08)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Helvetica,Arial,sans-serif;transition:background .25s,color .25s}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:28px 20px 60px;display:grid;grid-template-columns:300px 1fr;gap:28px}
+@media(max-width:860px){.wrap{grid-template-columns:1fr}}
+.card{background:var(--panel);border:1px solid var(--border);border-radius:16px;box-shadow:var(--shadow);transition:background .25s,border-color .25s}
+aside{position:sticky;top:20px;align-self:start}
+@media(max-width:860px){aside{position:static}}
+.side{padding:24px}
+.avatar{width:100%;aspect-ratio:1;border-radius:50%;object-fit:cover;border:3px solid var(--border);background:linear-gradient(135deg,var(--acc),var(--acc2))}
+h1{font-size:26px;margin:18px 0 0;letter-spacing:-.02em}
+.handle{color:var(--muted);margin:2px 0 14px}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;padding:10px 14px;border-radius:10px;border:1px solid var(--border);background:var(--panel2);font-weight:600;cursor:pointer;color:var(--text);font-size:14px;transition:.2s}
+.btn:hover{border-color:var(--acc);transform:translateY(-1px)}
+.btn.primary{background:linear-gradient(135deg,var(--acc),var(--acc2));border:0;color:#fff}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0}
+.tag{font-size:11.5px;padding:3px 10px;border-radius:999px;border:1px solid var(--border);color:var(--muted)}
+.meta{list-style:none;padding:0;margin:14px 0 0;color:var(--muted);font-size:13.5px;display:grid;gap:8px}
+.meta b{color:var(--text);font-weight:600}
+.stack{display:grid;gap:12px;margin-top:14px}
+main{display:grid;gap:20px;min-width:0}
+.top{display:flex;justify-content:space-between;align-items:center;padding:18px 22px;gap:12px}
+.top h2{margin:0;font-size:18px}
+.top p{margin:2px 0 0;color:var(--muted);font-size:13px}
+.toggle{display:flex;align-items:center;gap:10px;cursor:pointer;user-select:none;font-size:12.5px;color:var(--muted);background:none;border:0;padding:0;font-family:inherit}
+.sw{width:52px;height:28px;border-radius:999px;background:var(--chip);border:1px solid var(--border);position:relative;transition:.25s}
+.sw::after{content:"";position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:linear-gradient(135deg,var(--acc),var(--acc2));transition:.25s}
+:root[data-theme="light"] .sw::after{transform:translateX(24px)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+@media(max-width:700px){.stats{grid-template-columns:repeat(2,1fr)}}
+.stat{padding:20px 12px;text-align:center}
+.stat b{display:block;font-size:28px;color:var(--acc);letter-spacing:-.02em}
+.stat span{color:var(--muted);font-size:12.5px}
+.sec{padding:22px}
+.sec h3{margin:0 0 14px;font-size:16px;display:flex;align-items:center;gap:8px}
+.sec h3::before{content:"";width:4px;height:16px;border-radius:2px;background:linear-gradient(var(--acc),var(--acc2))}
+.pipe{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;background:var(--panel2);border:1px solid var(--border);border-radius:10px;padding:12px 14px;color:var(--muted);overflow-x:auto;white-space:nowrap;margin-top:12px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:700px){.grid2{grid-template-columns:1fr}}
+.item{padding:16px;border-radius:12px;background:var(--panel2);border:1px solid var(--border)}
+.item h4{margin:0 0 6px;font-size:14px;color:var(--acc)}
+.item p{margin:0;color:var(--muted);font-size:13.5px}
+.group{margin-bottom:16px}
+.group small{display:block;color:var(--muted);font-weight:700;letter-spacing:.08em;font-size:10.5px;margin-bottom:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{padding:5px 12px;border-radius:999px;background:var(--chip);border:1px solid var(--border);font-size:12.5px;font-weight:600;color:var(--acc)}
+.proj{padding:20px;display:flex;flex-direction:column;gap:10px;transition:.2s}
+.proj:hover{transform:translateY(-3px);border-color:var(--acc)}
+.proj h4{margin:0;font-size:17px}
+.proj p{margin:0;color:var(--muted);font-size:13.5px;flex:1}
+.links{display:flex;gap:14px;font-weight:700;font-size:13px;color:var(--acc)}
+.links a:hover{text-decoration:underline}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+td{padding:10px 8px;border-top:1px solid var(--border);vertical-align:top;color:var(--muted)}
+td a{color:var(--acc);font-weight:600}
+.cta{padding:28px;text-align:center;background:linear-gradient(135deg,rgba(168,85,247,.14),rgba(109,40,217,.06))}
+.cta h3{margin:0 0 6px;font-size:20px;justify-content:center}
+.cta h3::before{display:none}
+.cta .row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:14px}
+.cta .btn{width:auto}
+footer{grid-column:1/-1;text-align:center;color:var(--muted);font-size:12px}
+</style>
+<script>
+(function(){var t=null;try{t=localStorage.getItem("theme")}catch(e){}
+if(!t){t=window.matchMedia&&matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"}
+document.documentElement.setAttribute("data-theme",t)})();
+</script>
+</head>
+<body>
+<div class="wrap">
+<aside>
+ <div class="card side">
+  <img class="avatar" src="https://github.com/HP04Harsh.png" alt="Harsh Pardhi" onerror="this.style.display='none'">
+  <h1>Harsh Pardhi</h1>
+  <div class="handle">@HP04Harsh</div>
+  <a class="btn primary" href="https://github.com/HP04Harsh" target="_blank" rel="noopener">Follow on GitHub</a>
+  <div class="tags"><span class="tag">Applied AI Engineer</span><span class="tag">RAG</span><span class="tag">AI Agents</span><span class="tag">Azure</span><span class="tag">Open to work</span></div>
+  <ul class="meta">
+   <li><b>Company</b> Hexaware Technologies</li>
+   <li><b>Location</b> Gondia, Maharashtra</li>
+   <li><b>Open to</b> Bengaluru, Hyderabad, Pune, Chennai, Remote</li>
+  </ul>
+  <div class="stack">
+   <a class="btn" href="https://harsh-pardhi.vercel.app" target="_blank" rel="noopener">Portfolio</a>
+   <a class="btn" href="https://linkedin.com/in/harsh-pardhi" target="_blank" rel="noopener">LinkedIn</a>
+   <a class="btn" href="https://harsh-pardhi.vercel.app/Harsh_Pardhi_Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
+   <a class="btn" href="mailto:harshpardhi477@gmail.com">Email</a>
+  </div>
+ </div>
+</aside>
+
+<main>
+ <div class="card top">
+  <div><h2>Welcome to Harsh's Hub</h2><p>Explore my AI projects, cloud work and open source</p></div>
+  <button class="toggle" id="tg" aria-label="Toggle dark and light theme"><span id="tl">Dark</span><span class="sw"></span></button>
+ </div>
+
+ <div class="stats">
+  <div class="card stat"><b>2+</b><span>years building AI &amp; automation</span></div>
+  <div class="card stat"><b>2</b><span>production Copilot Studio assistants</span></div>
+  <div class="card stat"><b>5,000+</b><span>users migrated to Microsoft 365</span></div>
+  <div class="card stat"><b>60–70%</b><span>faster migration support response</span></div>
+ </div>
+
+ <section class="card sec">
+  <h3>About</h3>
+  <p style="margin:0;color:var(--muted)">I'm a Software Engineer at <b style="color:var(--text)">Hexaware Technologies</b>. I build AI assistants, RAG applications and agents on Azure and Microsoft 365, and I design them so people can check the answer and approve the change.</p>
+  <div class="pipe">retrieve from approved sources → show cost + policy checks → human approves → act</div>
+ </section>
+
+ <section class="card sec">
+  <h3>Impact at work</h3>
+  <div class="grid2">
+   <div class="item"><h4>Copilot Studio assistants</h4><p>2 in production. The support assistant cut troubleshooting response time by 60–70%. The PMO assistant cut leaders' effort by 30–40%.</p></div>
+   <div class="item"><h4>Workflow automation</h4><p>15–20+ Power Automate workflows ran the full user journey of a multi-tenant Microsoft 365 migration, triggered by each user's move date.</p></div>
+   <div class="item"><h4>Project onboarding platform</h4><p>Power Apps, SharePoint, Power Automate and Power BI. Now the transformation team's main onboarding tool with 40+ projects onboarded.</p></div>
+   <div class="item"><h4>Migration and storage</h4><p>Moved on-prem OneDrive for Business sites to Microsoft 365 for 5,000+ users. Assessed 10TB+ across 2 NetApp clusters.</p></div>
+  </div>
+ </section>
+
+ <section class="card sec">
+  <h3>Tech stack</h3>
+  <div class="group"><small>AI &amp; LLMS</small><div class="chips"><span class="chip">RAG</span><span class="chip">AI Agents</span><span class="chip">Prompt Engineering</span><span class="chip">Azure OpenAI</span><span class="chip">Azure AI Foundry</span><span class="chip">Azure AI Search</span><span class="chip">Copilot Studio</span><span class="chip">MCP</span></div></div>
+  <div class="group"><small>FRAMEWORKS &amp; VECTOR SEARCH</small><div class="chips"><span class="chip">LangChain</span><span class="chip">LangGraph</span><span class="chip">LangSmith</span><span class="chip">Qdrant</span><span class="chip">Groq</span></div></div>
+  <div class="group"><small>CODE</small><div class="chips"><span class="chip">Python</span><span class="chip">FastAPI</span><span class="chip">MongoDB</span><span class="chip">Bash</span><span class="chip">PowerShell</span><span class="chip">Git</span><span class="chip">GitHub</span></div></div>
+  <div class="group"><small>CLOUD &amp; DEVOPS</small><div class="chips"><span class="chip">Azure</span><span class="chip">Docker</span><span class="chip">Kubernetes</span><span class="chip">Terraform</span><span class="chip">Azure DevOps</span><span class="chip">Linux</span></div></div>
+  <div class="group" style="margin:0"><small>MICROSOFT 365 &amp; POWER PLATFORM</small><div class="chips"><span class="chip">Power Automate</span><span class="chip">Power Apps</span><span class="chip">Power BI</span><span class="chip">SharePoint</span></div></div>
+ </section>
+
+ <section>
+  <h3 style="margin:0 0 12px;font-size:16px">Featured projects</h3>
+  <div class="grid2">
+   <div class="card proj"><h4>InfraGenie</h4><p>Multi-agent assistant for Azure operations. One router agent and eight specialist agents behind one plain-English chat. Shows cost estimates and policy checks before any change, and raises ServiceNow tickets with root-cause reports.</p><div class="chips"><span class="chip">Python</span><span class="chip">FastAPI</span><span class="chip">React</span><span class="chip">MongoDB</span><span class="chip">Docker</span><span class="chip">Terraform</span></div><div class="links"><a href="https://infragenie-ai.vercel.app" target="_blank" rel="noopener">Live demo</a><a href="https://github.com/HP04Harsh/infragenie-aiops" target="_blank" rel="noopener">Source</a></div></div>
+   <div class="card proj"><h4>PDF RAG API</h4><p>Question answering over PDFs. Documents are chunked, embedded with sentence-transformers and stored in Qdrant. The closest chunks go to a Groq-hosted LLM, and a Redis Queue worker handles requests in the background.</p><div class="chips"><span class="chip">FastAPI</span><span class="chip">Qdrant</span><span class="chip">Groq</span><span class="chip">LangChain</span><span class="chip">Redis</span><span class="chip">Docker</span></div><div class="links"><a href="https://github.com/HP04Harsh/qdrant-groq-rag-api" target="_blank" rel="noopener">Source</a></div></div>
+   <div class="card proj"><h4>Smart Search &amp; Analyzer</h4><p>AI assistant for documents and images. Ask questions about PDF, DOCX and images, including webcam photos. Users bring their own API key, so no shared key is stored.</p><div class="chips"><span class="chip">JavaScript</span><span class="chip">Vite</span><span class="chip">Python</span><span class="chip">Groq API</span></div><div class="links"><a href="https://smart-search-analyzer.vercel.app" target="_blank" rel="noopener">Live demo</a><a href="https://github.com/HP04Harsh/Smart-Search-Analyzer" target="_blank" rel="noopener">Source</a></div></div>
+   <div class="card proj"><h4>LangGraph Workflows</h4><p>Graph-based chat workflows with Groq models. Sequential graphs, conditional routing between models, and chat state saved and resumed from MongoDB by thread ID.</p><div class="chips"><span class="chip">LangGraph</span><span class="chip">Groq</span><span class="chip">MongoDB</span><span class="chip">Docker</span></div><div class="links"><a href="https://github.com/HP04Harsh/langgraph-workflows-lab" target="_blank" rel="noopener">Source</a></div></div>
+  </div>
+ </section>
+
+ <section class="card sec">
+  <h3>More projects</h3>
+  <table>
+   <tr><td><a href="https://github.com/HP04Harsh/FastAPI-Projects" target="_blank" rel="noopener">FastAPI-Projects</a></td><td>13 FastAPI services: CRUD with SQLite and SQLModel, API-key protected writes, MongoDB with Groq contract analysis, and a Qdrant RAG endpoint</td></tr>
+   <tr><td><a href="https://github.com/HP04Harsh/azure-multi-region-dr-terraform" target="_blank" rel="noopener">azure-multi-region-dr-terraform</a></td><td>Two-region Azure disaster recovery with VM Scale Sets, Azure SQL geo-replication and Traffic Manager, all in Terraform</td></tr>
+   <tr><td><a href="https://github.com/HP04Harsh/k8s-sec-observability" target="_blank" rel="noopener">k8s-sec-observability</a></td><td>AKS with Terraform, Kyverno security policies, Istio, OpenTelemetry, Jaeger and Grafana</td></tr>
+   <tr><td><a href="https://github.com/HP04Harsh/KubeScale-Ops" target="_blank" rel="noopener">KubeScale-Ops</a></td><td>Kubernetes cost tracking on a KinD cluster with Kubecost, Prometheus and Grafana</td></tr>
+   <tr><td><a href="https://github.com/HP04Harsh/Azure-Devops-Pipeline" target="_blank" rel="noopener">Azure-Devops-Pipeline</a></td><td>Terraform plan and apply through an Azure DevOps pipeline with remote state</td></tr>
+  </table>
+ </section>
+
+ <section class="card sec">
+  <h3>Certifications</h3>
+  <div class="chips"><span class="chip">AZ-104 · Azure Administrator Associate</span><span class="chip">AZ-900 · Azure Fundamentals</span></div>
+ </section>
+
+ <section class="card cta">
+  <h3>Hiring an Applied AI Engineer? Let's talk.</h3>
+  <div style="color:var(--muted)">Open to Bengaluru, Hyderabad, Pune, Chennai and remote roles.</div>
+  <div class="row">
+   <a class="btn primary" href="mailto:harshpardhi477@gmail.com">Email me</a>
+   <a class="btn" href="https://linkedin.com/in/harsh-pardhi" target="_blank" rel="noopener">LinkedIn</a>
+   <a class="btn" href="https://harsh-pardhi.vercel.app" target="_blank" rel="noopener">Portfolio</a>
+  </div>
+ </section>
+</main>
+<footer>© Harsh Pardhi · HP04Harsh</footer>
+</div>
+<script>
+var root=document.documentElement,tg=document.getElementById("tg"),tl=document.getElementById("tl");
+function label(){tl.textContent=root.getAttribute("data-theme")==="light"?"Light":"Dark"}
+label();
+tg.addEventListener("click",function(){
+  var n=root.getAttribute("data-theme")==="light"?"dark":"light";
+  root.setAttribute("data-theme",n);
+  try{localStorage.setItem("theme",n)}catch(e){}
+  label();
+});
+</script>
+</body>
+</html>
