@@ -26,7 +26,7 @@
 
 ## About
 
-I'm a Software Engineer at **Hexaware Technologies**. I build AI assistants, RAG applications and agents on Azure and Microsoft 365, and I design them so people can **check the answer and approve the change**.
+I'm a Software Engineer at **Hexaware Technologies Ltd**. I build AI assistants, RAG applications and agents on Azure and Microsoft 365, and I design them so people can **check the answer and approve the change**.
 
 ```text
 retrieve from approved sources  →  show cost + policy checks  →  human approves  →  act
