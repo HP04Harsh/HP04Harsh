@@ -5,7 +5,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-  <img src="assets/hero-dark.svg" width="100%" alt="Harsh Pardhi, Applied AI Engineer">
+  <img src="assets/hero-dark.svg" width="100%" alt="Harsh Pardhi, Software Engineer - Applied AI & Backend Systems">
 </picture>
 
 <p>
