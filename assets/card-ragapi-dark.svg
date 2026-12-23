@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="184" viewBox="0 0 412 184">
+  <rect x="0.5" y="0.5" width="411" height="183" rx="8" fill="#11161C" stroke="#222A35"/>
+  <rect x="0.5" y="14" width="3" height="24" rx="1.5" fill="#76B900"/>
+
+  <text x="20" y="29" font-family="'Cascadia Code','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="9.5" font-weight="700" fill="#76B900" letter-spacing="0.8">ASYNC RAG BACKEND</text>
+
+  <rect x="292" y="15" width="100" height="20" rx="4" fill="#151C24" fill-opacity="1" stroke="#273240" stroke-opacity="1"/>
+  <text x="342.0" y="28.3" font-family="'Cascadia Code','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="8.8" font-weight="700" fill="#7C8A99" text-anchor="middle" letter-spacing="0.5">FASTAPI · RQ</text>
+
+  <text x="20" y="61" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="18.5" font-weight="800" fill="#F2F5F7" letter-spacing="-0.3">qdrant-groq-rag-api</text>
+
+  <text x="20" y="86" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="12.2" fill="#B4C0CC">Non-blocking PDF ingestion and retrieval API backed by</text>
+  <text x="20" y="104" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="12.2" fill="#B4C0CC">Redis Queue workers, dense vectors, and low-latency Groq.</text>
+
+  <text x="20" y="130" font-family="'Cascadia Code','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="10.0" font-weight="600" fill="#7C8A99">CLI + REST API · Pydantic validation · Docker</text>
+
+  <line x1="20" y1="145" x2="392" y2="145" stroke="#1E2631" stroke-width="1"/>
+  <text x="20" y="165" font-family="'Cascadia Code','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="9.7" font-weight="600" fill="#B4C0CC">Python · FastAPI · Qdrant · Redis Queue · Groq</text>
+  <text x="392" y="165" font-family="'Cascadia Code','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="10.5" font-weight="700" fill="#76B900" text-anchor="end">→</text>
+</svg>
