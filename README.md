@@ -2,19 +2,20 @@
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-  <img src="assets/hero-dark.svg" width="100%" alt="Harsh Pardhi — Applied AI & Backend Systems Engineer">
-</picture>
+<h1>Harsh Pardhi</h1>
 
-<br/>
+<h3>Applied AI &amp; Backend Systems Engineer</h3>
 
 <p>
-<a href="https://github.com/HP04Harsh/HP04Harsh/raw/main/Harsh_Pardhi_Resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-resume-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-resume-light.svg"><img src="assets/btn-resume-dark.svg" height="36" alt="Download Resume PDF"></picture></a>&nbsp;
-<a href="https://harsh-pardhi.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-portfolio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-portfolio-light.svg"><img src="assets/btn-portfolio-dark.svg" height="36" alt="Portfolio"></picture></a>&nbsp;
-<a href="https://linkedin.com/in/harsh-pardhi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-linkedin-light.svg"><img src="assets/btn-linkedin-dark.svg" height="36" alt="LinkedIn"></picture></a>&nbsp;
-<a href="mailto:harshpardhi477@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-email-light.svg"><img src="assets/btn-email-dark.svg" height="36" alt="Email"></picture></a>
+Building production RAG pipelines, multi-agent workflows, and guardrailed LLM infrastructure on Microsoft Azure.<br/>
+<sub>Hexaware Technologies &nbsp;·&nbsp; 2+ Years Experience &nbsp;·&nbsp; AZ-104 &amp; AZ-900 Certified &nbsp;·&nbsp; Remote (US/EU Overlap) &amp; India Hubs</sub>
+</p>
+
+<p>
+<a href="https://github.com/HP04Harsh/HP04Harsh/raw/main/Harsh_Pardhi_Resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-resume-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-resume-light.svg"><img src="assets/btn-resume-dark.svg" height="38" alt="Download Resume PDF"></picture></a>&nbsp;
+<a href="https://harsh-pardhi.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-portfolio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-portfolio-light.svg"><img src="assets/btn-portfolio-dark.svg" height="38" alt="Portfolio"></picture></a>&nbsp;
+<a href="https://linkedin.com/in/harsh-pardhi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-linkedin-light.svg"><img src="assets/btn-linkedin-dark.svg" height="38" alt="LinkedIn"></picture></a>&nbsp;
+<a href="mailto:harshpardhi477@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-email-light.svg"><img src="assets/btn-email-dark.svg" height="38" alt="Email"></picture></a>
 </p>
 
 <picture>
@@ -29,10 +30,10 @@
 
 ### Profile
 
-Software Engineer with **2+ years of production experience** shipping AI assistants, RAG pipelines, and enterprise workflow automation on **Microsoft Azure**. I specialize in building LLM applications that are **grounded, guardrailed, cost-bounded, and safe for real production users**.
+Software Engineer with **2+ years of production experience** building AI assistants, RAG pipelines, and enterprise workflow automation on **Microsoft Azure**. I design LLM systems that are **grounded on verified sources, guardrailed before execution, cost-bounded, and built for real production teams**.
 
-> **Open to:** Applied AI Engineer · AI Platform / LLMOps Engineer · Backend AI Systems Engineer  
-> **Locations:** Remote (Global US & EU overlap) · Bengaluru · Hyderabad · Pune · Chennai
+**Target Roles:** Applied AI Engineer · AI Platform / LLMOps Engineer · Backend AI Systems Engineer  
+**Preferred Locations:** Remote (Global US & EU overlap) · Bengaluru · Hyderabad · Pune · Chennai
 
 ---
 
@@ -40,12 +41,12 @@ Software Engineer with **2+ years of production experience** shipping AI assista
 
 **Software Engineer** — Hexaware Technologies Ltd., Chennai &nbsp;|&nbsp; *Jul 2024 – Present*
 
-| Focus Area | Production Outcome |
+| Segment | Production Impact |
 | :--- | :--- |
-| **Production AI Assistants** | Architected and deployed **2 production AI assistants** (Copilot Studio) grounded on approved technical runbooks with structured routing and fallback handling — cutting troubleshooting response time by **60–70%** and executive WSR reporting effort by **30–40%**. |
-| **Event-Driven Orchestration** | Engineered **15–20+ Power Automate workflows** as multi-tenant pipelines across Microsoft 365 (provisioning, access requests, state triggers, lifecycle notifications), eliminating manual coordination. |
-| **Internal Platform Engineering** | Owned end-to-end onboarding platform (Power Apps, SharePoint, Power Automate, Power BI) serving **40+ enterprise transformation projects** with automated milestone alerts and **3 live dashboards**. |
-| **Data & Cloud Automation** | Built PowerShell + REST API extraction pipelines across **10TB+ on 2 NetApp ONTAP clusters** (surfacing ACL risks & orphaned data in 9 reports); executed pre/post-validated cloud migrations (ShareGate, PowerShell) for **5,000+ users**. |
+| **Production AI Assistants** | Architected and deployed **2 production AI assistants** (Copilot Studio) grounded on approved technical runbooks with structured routing and fallback handling — reducing troubleshooting response time by **60–70%** and executive WSR reporting effort by **30–40%**. |
+| **Event-Driven Orchestration** | Engineered **15–20+ Power Automate workflows** as multi-tenant pipelines across Microsoft 365 (automated provisioning, access requests, state triggers, lifecycle notifications), eliminating manual coordination. |
+| **Internal Platform Engineering** | Owned an end-to-end onboarding platform (Power Apps, SharePoint, Power Automate, Power BI) now serving **40+ enterprise transformation projects** with automated milestone alerts and **3 live dashboards**. |
+| **Data & Cloud Automation** | Built PowerShell + REST API extraction pipelines across **10TB+ on 2 NetApp ONTAP clusters** (surfacing ACL security risks and orphaned data in 9 reports); executed pre/post-validated cloud migrations (ShareGate, PowerShell) for **5,000+ users**. |
 
 ---
 
@@ -54,74 +55,77 @@ Software Engineer with **2+ years of production experience** shipping AI assista
 <div align="center">
 <table>
 <tr>
-<td>
+<td align="center" valign="top">
 <a href="https://github.com/HP04Harsh/guardwrap-shield">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-guardwrap-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/card-guardwrap-light.svg">
-  <img src="assets/card-guardwrap-dark.svg" width="412" alt="GuardWrap (@shield) — LLM Security and FinOps Decorator">
+  <img src="assets/card-guardwrap-dark.svg" width="410" alt="GuardWrap (@shield) — LLM Security and FinOps Decorator">
 </picture>
 </a>
+<br/>
+<sub><a href="https://github.com/HP04Harsh/guardwrap-shield"><strong>GitHub Repository ↗</strong></a> &nbsp;·&nbsp; MIT License &nbsp;·&nbsp; Zero Core Dependencies</sub>
 </td>
-<td>
+<td align="center" valign="top">
 <a href="https://github.com/HP04Harsh/qdrant-groq-rag-api">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-ragapi-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/card-ragapi-light.svg">
-  <img src="assets/card-ragapi-dark.svg" width="412" alt="qdrant-groq-rag-api — Async PDF RAG Microservice">
+  <img src="assets/card-ragapi-dark.svg" width="410" alt="qdrant-groq-rag-api — Async RAG Backend">
 </picture>
 </a>
+<br/>
+<sub><a href="https://github.com/HP04Harsh/qdrant-groq-rag-api"><strong>GitHub Repository ↗</strong></a> &nbsp;·&nbsp; FastAPI · Qdrant · Redis Queue</sub>
 </td>
 </tr>
 <tr>
-<td>
+<td align="center" valign="top">
 <a href="https://github.com/HP04Harsh/Smart-Search-Analyzer">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-smartsearch-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/card-smartsearch-light.svg">
-  <img src="assets/card-smartsearch-dark.svg" width="412" alt="Smart Search & Analyzer — Multimodal Document Workspace">
+  <img src="assets/card-smartsearch-dark.svg" width="410" alt="Smart Search & Analyzer — Multimodal AI App">
 </picture>
 </a>
+<br/>
+<sub><a href="https://github.com/HP04Harsh/Smart-Search-Analyzer"><strong>GitHub Repository ↗</strong></a> &nbsp;·&nbsp; <a href="https://smart-search-analyzer.vercel.app"><strong>Live Demo ↗</strong></a> &nbsp;·&nbsp; MIT License</sub>
 </td>
-<td>
+<td align="center" valign="top">
 <a href="https://github.com/HP04Harsh/k8s-sec-observability">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-akssec-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/card-akssec-light.svg">
-  <img src="assets/card-akssec-dark.svg" width="412" alt="k8s-sec-observability — AKS Security and Telemetry">
+  <img src="assets/card-akssec-dark.svg" width="410" alt="k8s-sec-observability — Cloud and Observability">
 </picture>
 </a>
+<br/>
+<sub><a href="https://github.com/HP04Harsh/k8s-sec-observability"><strong>GitHub Repository ↗</strong></a> &nbsp;·&nbsp; Terraform · AKS · Istio · OTel</sub>
 </td>
 </tr>
 </table>
-
-<sub>Live deployment: <a href="https://smart-search-analyzer.vercel.app"><strong>smart-search-analyzer.vercel.app</strong></a> &nbsp;·&nbsp; Interactive portfolio: <a href="https://harsh-pardhi.vercel.app"><strong>harsh-pardhi.vercel.app</strong></a></sub>
 </div>
 
-<details>
-<summary><strong>Selected Additional Repositories</strong> &nbsp;(AI agents, microservices, DevSecOps &amp; Azure IaC)</summary>
+---
 
-<br/>
+### Selected Repositories
 
-| Repository | Domain | Highlights |
+| Segment | Repository | Summary |
 | :--- | :--- | :--- |
-| [Sanjeevani-Medicine-AI](https://github.com/HP04Harsh/Sanjeevani-Medicine-AI) | Vision AI | Medicine packaging scanner (Streamlit, FastAPI, Groq Vision) with safety guardrails and Hinglish explanations |
-| [langgraph-workflows-lab](https://github.com/HP04Harsh/langgraph-workflows-lab) | Agentic AI | Stateful LangGraph examples: conditional routing, multimodal chat, and persistent MongoDB checkpointing |
-| [mem0-memory-demo](https://github.com/HP04Harsh/mem0-memory-demo) | AI Memory | Persistent user-preference memory layer using Mem0, Hugging Face embeddings, Qdrant, and Groq |
-| [AI-Engineering-1-30-Days-Journey](https://github.com/HP04Harsh/AI-Engineering-1-30-Days-Journey) | Applied AI | Progressive build series (through Day 17): RAG pipelines, conversational memory, tool planning, and MCP |
-| [FastAPI-Projects](https://github.com/HP04Harsh/FastAPI-Projects) | Backend | 13 standalone FastAPI services covering SQLModel/SQLite, API-key auth, MongoDB + Groq, and Qdrant RAG |
-| [enterprise-devsecops-gitops-platform](https://github.com/HP04Harsh/enterprise-devsecops-gitops-platform) | DevSecOps | Cloud-native GitOps monorepo with GitHub Actions, SonarCloud SAST, Trivy image scanning, and ArgoCD |
-| [azure-multi-region-dr-terraform](https://github.com/HP04Harsh/azure-multi-region-dr-terraform) | Azure IaC | Multi-region active-passive disaster recovery with VM Scale Sets, geo-replicated Azure SQL, and Traffic Manager |
-| [KubeScale-Ops](https://github.com/HP04Harsh/KubeScale-Ops) | FinOps / K8s | Kubernetes cost tracking and governance with KinD, Kubecost, Prometheus, Grafana, and Ansible automation |
-| [No-code-terraform-deployer](https://github.com/HP04Harsh/No-code-terraform-deployer) | Automation | Power App → Power Automate → GitHub Actions → Terraform pipeline for Azure Landing Zone provisioning |
-
-</details>
+| **Applied AI & Vision** | [Sanjeevani-Medicine-AI](https://github.com/HP04Harsh/Sanjeevani-Medicine-AI) | Medicine packaging scanner (Streamlit, FastAPI, Groq Vision) with safety guardrails and Hinglish explanations |
+| **Agentic Workflows** | [langgraph-workflows-lab](https://github.com/HP04Harsh/langgraph-workflows-lab) | Stateful LangGraph workflows featuring conditional routing, multimodal chat, and persistent MongoDB checkpointing |
+| **AI Memory Layer** | [mem0-memory-demo](https://github.com/HP04Harsh/mem0-memory-demo) | Persistent user-preference memory layer built with Mem0, Hugging Face embeddings, Qdrant, and Groq |
+| **AI Engineering Series** | [AI-Engineering-1-30-Days-Journey](https://github.com/HP04Harsh/AI-Engineering-1-30-Days-Journey) | Progressive hands-on build series (through Day 17) covering RAG, memory, tool planning, and MCP servers |
+| **Backend Microservices** | [FastAPI-Projects](https://github.com/HP04Harsh/FastAPI-Projects) | 13 standalone FastAPI services with SQLModel/SQLite, API-key authentication, MongoDB + Groq, and Qdrant RAG |
+| **DevSecOps & GitOps** | [enterprise-devsecops-gitops-platform](https://github.com/HP04Harsh/enterprise-devsecops-gitops-platform) | Cloud-native GitOps monorepo with GitHub Actions, SonarCloud SAST, Trivy image scanning, and ArgoCD |
+| **Azure Disaster Recovery** | [azure-multi-region-dr-terraform](https://github.com/HP04Harsh/azure-multi-region-dr-terraform) | Multi-region active-passive Azure DR in Terraform (VM Scale Sets, geo-replicated Azure SQL, Traffic Manager) |
+| **Kubernetes FinOps** | [KubeScale-Ops](https://github.com/HP04Harsh/KubeScale-Ops) | Kubernetes cost tracking and governance with KinD, Kubecost, Prometheus, Grafana, and Ansible automation |
+| **Cloud Provisioning** | [No-code-terraform-deployer](https://github.com/HP04Harsh/No-code-terraform-deployer) | Automated Azure Landing Zone deployer connecting Power App → Power Automate → GitHub Actions → Terraform |
 
 ---
 
 ### Core Technical Stack
 
-| Domain | Technologies |
+| Segment | Technologies |
 | :--- | :--- |
 | **Applied AI & Agents** | Azure OpenAI, Groq, RAG, Hybrid Search, Embeddings, Qdrant, pgvector, LangGraph, LangChain, LangSmith, MCP, Tool Calling, Multi-Agent Systems, Guardrails |
 | **Backend & Data** | Python (Asyncio, Pydantic), FastAPI, REST APIs, PostgreSQL, MongoDB, SQL, Redis / Redis Queue (RQ), PowerShell, Bash, JavaScript, Git |
@@ -130,67 +134,27 @@ Software Engineer with **2+ years of production experience** shipping AI assista
 
 ---
 
-### Certifications & Education
+### Certifications
 
 <div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/certs-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/certs-light.svg">
-  <img src="assets/certs-dark.svg" width="100%" alt="Microsoft Certifications — AZ-104 and AZ-900 Earned; AI-103 and AI-300 In Prep">
+  <img src="assets/certs-dark.svg" width="100%" alt="Microsoft Certifications — AZ-104 Azure Administrator Associate and AZ-900 Azure Fundamentals">
 </picture>
 </div>
 
-| Credential / Degree | Institution | Period |
-| :--- | :--- | :--- |
-| **Microsoft Certified: Azure Administrator Associate (AZ-104)** | Microsoft | Earned Nov 2026 |
-| **Microsoft Certified: Azure Fundamentals (AZ-900)** | Microsoft | Earned Mar 2025 |
-| **Master of Computer Applications (MCA)** | Mangalayatan University (Online) | 2026 – 2028 |
-| **Bachelor of Computer Applications (BCA)** — CGPA 8.90/10 | Dr. Babasaheb Ambedkar Marathwada University | 2020 – 2023 |
-
 ---
 
-### Active Engineering Roadmap (2026–2027)
+### Education
 
-Building a production-grade Applied AI & Platform Engineering portfolio across **6 core infrastructure systems** and an **Enterprise AI Cloud Transformation Suite**.
-
-| Timeline | System | Core Stack | Status |
-| :--- | :--- | :--- | :--- |
-| **Dec 2026** | **Enterprise RAG & Knowledge Intelligence Platform** — Hybrid retrieval, custom vs. Azure Document Intelligence parsing, citations, 50-Q RAGAS eval, Docker | FastAPI, PostgreSQL, pgvector, Azure Doc Intelligence, PyMuPDF, RAGAS, Langfuse, Redis | `Planned · Dec 26` |
-| **Jan 2027** | **Enterprise Multi-Agent Automation Platform** — Specialized agents, MCP tool calling, shared checkpointed state, human approval gates, retries & tracing | FastAPI, LangGraph, MCP, PostgreSQL, Microsoft Foundry, Langfuse | `Planned` |
-| **Feb 2027** | **AI Evaluation & Observability Platform** — Golden datasets, calibrated LLM-as-judge, prompt versioning, CI merge-blocking quality gates, Grafana dashboards | FastAPI, RAGAS, Langfuse, OpenTelemetry, GitHub Actions, Grafana | `Planned` |
-| **Mar 2027** | **Production LLM Serving & Infrastructure** — Self-hosted vLLM vs. hosted API benchmarks, AKS deployment, Terraform IaC, Prometheus & Grafana | FastAPI, vLLM, Docker, Kubernetes (AKS), Terraform, Prometheus, Grafana | `Planned` |
-| **Apr 2027** | **Enterprise AI Gateway & Guardrails Service** — Multi-provider routing, per-team rate limits, Redis semantic cache, PII masking & prompt-injection checks | FastAPI, Redis, PostgreSQL, LlamaFirewall, vLLM, Prometheus | `Planned` |
-| **May 2027** | **Real-Time Voice AI Agent** — Streaming ASR → LLM → TTS audio pipeline with VAD, interruption handling, latency optimization, and web UI | Python, Pipecat, FastAPI, WebSockets, Streaming ASR/TTS | `Planned` |
-
-<details>
-<summary><strong>Enterprise AI Cloud Transformation Suite</strong> &nbsp;(4 applied cloud-ops modules · Jan–Apr 2027)</summary>
-
-<br/>
-
-| Timeline | Module | Core Stack | Status |
-| :--- | :--- | :--- | :--- |
-| **Jan 2027** | **Autonomous Cloud Migration & Cutover Agent** — Synthetic 500+ user sandbox, LangGraph audit state machine, self-healing PowerShell/API fixes, `interrupt_before` approvals & rollback triggers | Python, FastAPI, LangGraph, PowerShell, Azure SDK, ShareGate APIs, MongoDB, Docker | `In Progress` |
-| **Feb 2027** | **Azure FinOps & Cost-Anomaly Co-Pilot** — Usage ingestion, idle resource anomaly detection, specialist right-sizing agents, approval workflow & MS Teams alerts | Python, FastAPI, LangGraph, PostgreSQL, Azure Cost Management API, Azure Monitor | `Planned` |
-| **Mar 2027** | **Legacy Runbook-to-Automation Generator** — Multimodal SOP ingestion, grounded Qdrant retrieval, PowerShell/Terraform/Power Automate generation with dry-run checks | Python, FastAPI, Qdrant, Azure OpenAI, PyMuPDF, Azure Doc Intelligence, LangGraph | `Planned` |
-| **Apr 2027** | **Agentic Pre-Sales & RFP Solution Architect** — RFP parser, winning-proposal RAG, multi-agent BOM & timeline estimator via Azure Retail Prices API, exportable decks | Python, FastAPI, LangGraph, Qdrant, Azure OpenAI, Azure Pricing API, React/Streamlit | `Planned` |
-
-</details>
-
-<details>
-<summary><strong>Engineering Depth &amp; Learning Curriculum</strong> &nbsp;(22-area structured track)</summary>
-
-<br/>
-
-| Pillar | Areas Covered |
-| :--- | :--- |
-| **Foundations & Backend** | Python, SQL & PostgreSQL, pgvector, FastAPI async systems, Linux & networking, React (as needed) |
-| **Applied AI & Agents** | LLM fundamentals, Advanced RAG, Agentic AI & multi-agent workflows, Microsoft Foundry, MCP Python SDK, Browser-use |
-| **Safety, Eval & Voice** | AI security & LlamaFirewall guardrails, RAGAS, DeepEval, Promptfoo, Pytest, Pipecat & multimodal vision-language models |
-| **Serving & Optimization** | LoRA / QLoRA fine-tuning, Unsloth, vLLM inference optimization, GPU/AI infrastructure fundamentals, Cloudflare Workers AI |
-| **Platform & Architecture** | Docker & Compose, GitHub Actions & Azure DevOps CI/CD, Kubernetes (AKS) & Helm, Terraform IaC, Prometheus, Grafana, Langfuse, HLD & LLD |
-| **Certifications Track** | AZ-900 (Earned) · AZ-104 (Earned) · AI-103 Azure AI Apps & Agents (In Prep) · AI-300 MLOps Engineer (In Prep) |
-
-</details>
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/education-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/education-light.svg">
+  <img src="assets/education-dark.svg" width="100%" alt="Education — MCA at Mangalayatan University and BCA with 8.90 CGPA">
+</picture>
+</div>
 
 ---
 
@@ -200,7 +164,7 @@ Building a production-grade Applied AI & Platform Engineering portfolio across *
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/cta-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/cta-light.svg">
-  <img src="assets/cta-dark.svg" width="100%" alt="Contact Harsh Pardhi for Applied AI or Backend Platform roles">
+  <img src="assets/cta-dark.svg" width="100%" alt="Hiring for Applied AI or Backend Platform roles? Get in touch.">
 </picture>
 </a>
 

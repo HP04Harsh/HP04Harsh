@@ -1,31 +1,62 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="178" viewBox="0 0 840 178">
-  <rect x="0.5" y="0.5" width="839" height="177" rx="8" fill="#FFFFFF" stroke="#DCE2E8"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="200" viewBox="0 0 840 200">
+  <rect x="0.5" y="0.5" width="839" height="199" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
 
-  <!-- Earned Row -->
-  <rect x="20" y="18" width="390" height="82" rx="6" fill="#F6F8FA" stroke="#C4CDD6"/>
-  <rect x="20" y="18" width="3" height="82" rx="1.5" fill="#5A9000"/>
-  <rect x="38" y="46" width="11.5" height="11.5" fill="#F25022"/><rect x="51.5" y="46" width="11.5" height="11.5" fill="#7FBA00"/><rect x="38" y="59.5" width="11.5" height="11.5" fill="#00A4EF"/><rect x="51.5" y="59.5" width="11.5" height="11.5" fill="#FFB900"/>
-  <text x="76" y="42" font-family="'Cascadia Code','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="10.2" font-weight="700" fill="#5A9000" letter-spacing="0.6">AZ-104  ·  NOV 2026</text>
-  <rect x="318" y="29" width="76" height="19" rx="4" fill="#76B900" fill-opacity="0.12" stroke="#5A9000" stroke-opacity="0.42"/>
-  <text x="356" y="41.8" font-family="'Cascadia Code','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="8.7" font-weight="700" fill="#5A9000" text-anchor="middle" letter-spacing="0.5">EARNED</text>
-  <text x="76" y="65" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="700" fill="#0D1117">Azure Administrator Associate</text>
-  <text x="76" y="84" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="11" fill="#5E6C7B">Microsoft Certified  ·  Role-Based Associate</text>
+  <!-- AZ-104 Card -->
+  <rect x="18" y="18" width="394" height="114" rx="9" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <rect x="18" y="34" width="3.5" height="82" rx="1.75" fill="#0078D4"/>
+  
+    <defs>
+      <linearGradient id="az104-light-bg" x1="0" y1="0" x2="0.9" y2="1">
+        <stop offset="0%" stop-color="#0078D4"/>
+        <stop offset="100%" stop-color="#005A9E"/>
+      </linearGradient>
+    </defs>
+    <polygon points="72,36 106,55.5 106,94.5 72,114 38,94.5 38,55.5" fill="#003F75" stroke="#7CE8FF" stroke-width="1.6" stroke-linejoin="round"/>
+    <polygon points="72,41 101.5,58 101.5,92 72,109 42.5,92 42.5,58" fill="url(#az104-light-bg)" stroke="#FFFFFF" stroke-opacity="0.24" stroke-width="1" stroke-linejoin="round"/>
+    <line x1="50" y1="60.5" x2="94" y2="60.5" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="0.9"/>
+    <text x="72" y="56.5" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter','Helvetica Neue',Arial,sans-serif" font-size="5.6" font-weight="700" fill="#E0F2FE" text-anchor="middle" letter-spacing="0.6">MICROSOFT</text>
+    <text x="72" y="79.5" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter','Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="800" fill="#FFFFFF" text-anchor="middle" letter-spacing="-0.3">AZ-104</text>
+    <text x="72" y="90.5" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter','Helvetica Neue',Arial,sans-serif" font-size="5.8" font-weight="700" fill="#BAE6FD" text-anchor="middle" letter-spacing="0.65">ASSOCIATE</text>
+    <polygon points="64.00,96.40 65.06,99.04 67.90,99.23 65.72,101.06 66.41,103.82 64.00,102.30 61.59,103.82 62.28,101.06 60.10,99.23 62.94,99.04" fill="#FFFFFF"/><polygon points="80.00,96.40 81.06,99.04 83.90,99.23 81.72,101.06 82.41,103.82 80.00,102.30 77.59,103.82 78.28,101.06 76.10,99.23 78.94,99.04" fill="#FFFFFF"/>
+    
+  <text x="122" y="47" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter','Helvetica Neue',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#0078D4">Microsoft Certified  ·  AZ-104</text>
+  <rect x="304" y="32" width="90" height="22" rx="11" fill="#76B900" fill-opacity="0.12" stroke="#5A9000" stroke-opacity="0.38"/>
+  <text x="349" y="46.5" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter','Helvetica Neue',Arial,sans-serif" font-size="9.8" font-weight="700" fill="#5A9000" text-anchor="middle">Earned · Nov 2026</text>
+  <text x="122" y="72" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter','Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="700" fill="#0F172A" letter-spacing="-0.2">Azure Administrator Associate</text>
+  <text x="122" y="93" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter','Helvetica Neue',Arial,sans-serif" font-size="11.2" fill="#64748B">Identities, governance, storage, compute,</text>
+  <text x="122" y="109" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter','Helvetica Neue',Arial,sans-serif" font-size="11.2" fill="#64748B">virtual networking &amp; cloud monitoring</text>
 
-  <rect x="430" y="18" width="390" height="82" rx="6" fill="#F6F8FA" stroke="#C4CDD6"/>
-  <rect x="430" y="18" width="3" height="82" rx="1.5" fill="#5A9000"/>
-  <rect x="448" y="46" width="11.5" height="11.5" fill="#F25022"/><rect x="461.5" y="46" width="11.5" height="11.5" fill="#7FBA00"/><rect x="448" y="59.5" width="11.5" height="11.5" fill="#00A4EF"/><rect x="461.5" y="59.5" width="11.5" height="11.5" fill="#FFB900"/>
-  <text x="486" y="42" font-family="'Cascadia Code','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="10.2" font-weight="700" fill="#5A9000" letter-spacing="0.6">AZ-900  ·  MAR 2025</text>
-  <rect x="728" y="29" width="76" height="19" rx="4" fill="#76B900" fill-opacity="0.12" stroke="#5A9000" stroke-opacity="0.42"/>
-  <text x="766" y="41.8" font-family="'Cascadia Code','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="8.7" font-weight="700" fill="#5A9000" text-anchor="middle" letter-spacing="0.5">EARNED</text>
-  <text x="486" y="65" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="700" fill="#0D1117">Azure Fundamentals</text>
-  <text x="486" y="84" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="11" fill="#5E6C7B">Microsoft Certified  ·  Cloud Foundation</text>
+  <!-- AZ-900 Card -->
+  <rect x="428" y="18" width="394" height="114" rx="9" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <rect x="428" y="34" width="3.5" height="82" rx="1.75" fill="#0078D4"/>
+  
+    <defs>
+      <linearGradient id="az900-light-bg" x1="0" y1="0" x2="0.9" y2="1">
+        <stop offset="0%" stop-color="#0078D4"/>
+        <stop offset="100%" stop-color="#005A9E"/>
+      </linearGradient>
+    </defs>
+    <polygon points="482,36 516,55.5 516,94.5 482,114 448,94.5 448,55.5" fill="#003F75" stroke="#7CE8FF" stroke-width="1.6" stroke-linejoin="round"/>
+    <polygon points="482,41 511.5,58 511.5,92 482,109 452.5,92 452.5,58" fill="url(#az900-light-bg)" stroke="#FFFFFF" stroke-opacity="0.24" stroke-width="1" stroke-linejoin="round"/>
+    <line x1="460" y1="60.5" x2="504" y2="60.5" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="0.9"/>
+    <text x="482" y="56.5" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter','Helvetica Neue',Arial,sans-serif" font-size="5.6" font-weight="700" fill="#E0F2FE" text-anchor="middle" letter-spacing="0.6">MICROSOFT</text>
+    <text x="482" y="79.5" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter','Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="800" fill="#FFFFFF" text-anchor="middle" letter-spacing="-0.3">AZ-900</text>
+    <text x="482" y="90.5" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter','Helvetica Neue',Arial,sans-serif" font-size="5.8" font-weight="700" fill="#BAE6FD" text-anchor="middle" letter-spacing="0.65">FUNDAMENTALS</text>
+    <polygon points="482.00,96.10 483.14,98.93 486.18,99.14 483.84,101.10 484.59,104.06 482.00,102.44 479.41,104.06 480.16,101.10 477.82,99.14 480.86,98.93" fill="#FFFFFF"/>
+    
+  <text x="532" y="47" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter','Helvetica Neue',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#0078D4">Microsoft Certified  ·  AZ-900</text>
+  <rect x="714" y="32" width="90" height="22" rx="11" fill="#76B900" fill-opacity="0.12" stroke="#5A9000" stroke-opacity="0.38"/>
+  <text x="759" y="46.5" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter','Helvetica Neue',Arial,sans-serif" font-size="9.8" font-weight="700" fill="#5A9000" text-anchor="middle">Earned · Mar 2025</text>
+  <text x="532" y="72" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter','Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="700" fill="#0F172A" letter-spacing="-0.2">Azure Fundamentals</text>
+  <text x="532" y="93" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter','Helvetica Neue',Arial,sans-serif" font-size="11.2" fill="#64748B">Cloud architecture, core Azure services,</text>
+  <text x="532" y="109" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter','Helvetica Neue',Arial,sans-serif" font-size="11.2" fill="#64748B">security, compliance &amp; cost management</text>
 
-  <!-- In Preparation Strip -->
-  <rect x="20" y="114" width="800" height="46" rx="6" fill="#F1F5F9" stroke="#D5DDE5" stroke-dasharray="4 3"/>
-  <text x="38" y="141" font-family="'Cascadia Code','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="9.6" font-weight="700" fill="#5E6C7B" letter-spacing="0.8">TARGET TRACK (IN PREP)</text>
-  <line x1="204" y1="126" x2="204" y2="148" stroke="#C4CDD6" stroke-width="1"/>
-  <circle cx="222" cy="137" r="3" fill="#0078D4"/>
-  <text x="233" y="141" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="11.8" font-weight="600" fill="#334155">AI-103  ·  Azure AI Apps &amp; Agents Developer</text>
-  <circle cx="536" cy="137" r="3" fill="#0078D4"/>
-  <text x="547" y="141" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="11.8" font-weight="600" fill="#334155">AI-300  ·  MLOps Engineer Certification</text>
+  <!-- Target Track Strip -->
+  <rect x="18" y="144" width="804" height="38" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-dasharray="4 3"/>
+  <text x="36" y="167" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter','Helvetica Neue',Arial,sans-serif" font-size="10.8" font-weight="700" fill="#64748B">IN PREPARATION</text>
+  <line x1="146" y1="154" x2="146" y2="172" stroke="#CBD5E1" stroke-width="1"/>
+  <circle cx="166" cy="163" r="3" fill="#0078D4"/>
+  <text x="177" y="167" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter','Helvetica Neue',Arial,sans-serif" font-size="11.8" font-weight="600" fill="#334155">AI-103 · Azure AI Apps &amp; Agents Developer</text>
+  <circle cx="484" cy="163" r="3" fill="#0078D4"/>
+  <text x="495" y="167" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Inter','Helvetica Neue',Arial,sans-serif" font-size="11.8" font-weight="600" fill="#334155">AI-300 · MLOps Engineer Certification</text>
 </svg>
