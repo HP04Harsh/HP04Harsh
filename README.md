@@ -130,7 +130,7 @@ Software Engineer with **2+ years of production experience** building AI assista
 | **Applied AI & Agents** | Azure OpenAI, Groq, RAG, Hybrid Search, Embeddings, Qdrant, pgvector, LangGraph, LangChain, LangSmith, MCP, Tool Calling, Multi-Agent Systems, Guardrails |
 | **Backend & Data** | Python (Asyncio, Pydantic), FastAPI, REST APIs, PostgreSQL, MongoDB, SQL, Redis / Redis Queue (RQ), PowerShell, Bash, JavaScript, Git |
 | **Cloud, Infra & LLMOps** | Microsoft Azure (AZ-104), Docker, Kubernetes (AKS), Terraform (IaC), GitHub Actions, Azure DevOps, ArgoCD, Prometheus, Grafana, OpenTelemetry, Istio, Kyverno, Linux |
-| **Enterprise Automation** | Microsoft Copilot Studio, Power Automate, Power Apps, Power BI, SharePoint APIs, ShareGate |
+| **Enterprise Automation** | Microsoft Copilot Studio, Power Automate, Power Apps, Power BI, ShareGate |
 
 ---
 
