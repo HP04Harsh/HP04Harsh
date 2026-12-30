@@ -7,17 +7,28 @@ Architecting grounded RAG pipelines, stateful multi-agent workflows, and guardra
 India · Open to Global Remote (US/EU Overlap) & India Tech Hubs (Bengaluru, Hyderabad, Pune, Chennai)
 
 [![Email](https://img.shields.io/badge/Email-harshpardhi477%40gmail.com-30363D?style=flat-square&labelColor=24292F&logo=gmail&logoColor=white)](mailto:harshpardhi477@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-in%2Fharsh--pardhi-0A66C2?style=flat-square&labelColor=24292F)](https://www.linkedin.com/in/harsh-pardhi)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-in%2Fharsh--pardhi-0A66C2?style=flat-square&labelColor=24292F&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xOSAzYTIgMiAwIDAgMSAyIDJ2MTRhMiAyIDAgMCAxLTIgMkg1YTIgMiAwIDAgMS0yLTJWNWEyIDIgMCAwIDEgMi0yaDE0bS0uNSAxNS41di01LjNhMy4yNiAzLjI2IDAgMCAwLTMuMjYtMy4yNmMtLjg1IDAtMS44NC41Mi0yLjI4IDEuM3YtMS4xMWgtMi43OXY4LjM3aDIuNzl2LTQuOTNjMC0uNzcuNjItMS40IDEuMzktMS40YTEuNCAxLjQgMCAwIDEgMS40IDEuNHY0LjkzaDIuNzVNNi44OCA4LjU2YTEuNjggMS42OCAwIDAgMCAxLjY4LTEuNjhjMC0uOTMtLjc1LTEuNjktMS42OC0xLjY5YTEuNjkgMS42OSAwIDAgMC0xLjY5IDEuNjljMCAuOTMuNzYgMS42OCAxLjY5IDEuNjhtMS4zOSA5Ljk0di04LjM3SDUuNXY4LjM3aDIuNzd6Ii8%2BPC9zdmc%2B)](https://www.linkedin.com/in/harsh-pardhi)
 [![Portfolio](https://img.shields.io/badge/Portfolio-harsh--pardhi.vercel.app-30363D?style=flat-square&labelColor=24292F&logo=vercel&logoColor=white)](https://harsh-pardhi.vercel.app)
-[![Resume](https://img.shields.io/badge/Resume-PDF-0969DA?style=flat-square&labelColor=24292F&logo=readthedocs&logoColor=white)](https://harsh-pardhi.vercel.app/Harsh_Pardhi_Resume.pdf)
+[![Resume](https://img.shields.io/badge/Resume-PDF-0969DA?style=flat-square&labelColor=24292F&logo=googledocs&logoColor=white)](https://harsh-pardhi.vercel.app/Harsh_Pardhi_Resume.pdf)
 
 ---
 
 ### Production Impact
 
-| **60–70%** | **30–40%** | **5,000+** | **10TB+** |
-| :--- | :--- | :--- | :--- |
-| **Faster Resolution**<br/>Grounded enterprise AI runbook assistants in production | **Less Reporting Effort**<br/>Automated executive reporting & live project dashboards | **Users Migrated**<br/>Automated pre/post-validation SharePoint & cloud migrations | **Storage Audited**<br/>NetApp ONTAP analytics & ACL risk reporting across 40+ projects |
+<table>
+  <tr>
+    <th align="left" width="25%">60–70%</th>
+    <th align="left" width="25%">30–40%</th>
+    <th align="left" width="25%">5,000+</th>
+    <th align="left" width="25%">10TB+</th>
+  </tr>
+  <tr>
+    <td valign="top"><strong>Faster Resolution</strong><br/>Grounded enterprise AI runbook assistants in production</td>
+    <td valign="top"><strong>Less Reporting Effort</strong><br/>Automated executive reporting &amp; live project dashboards</td>
+    <td valign="top"><strong>Users Migrated</strong><br/>Automated pre/post-validation SharePoint &amp; cloud migrations</td>
+    <td valign="top"><strong>Storage Audited</strong><br/>NetApp ONTAP analytics &amp; ACL risk reporting across 40+ projects</td>
+  </tr>
+</table>
 
 ---
 
@@ -58,19 +69,21 @@ India · Open to Global Remote (US/EU Overlap) & India Tech Hubs (Bengaluru, Hyd
   <tr>
     <td align="center" valign="middle" width="76">
       <a href="https://learn.microsoft.com/en-us/credentials/certifications/azure-administrator/">
-        <img src="https://learn.microsoft.com/media/learn/certification/badges/microsoft-certified-associate-badge.svg" width="56" height="56" alt="Microsoft Certified: Azure Administrator Associate (AZ-104)" />
+        <img src="https://learn.microsoft.com/media/learn/certification/badges/microsoft-certified-associate-badge.svg" width="54" height="54" alt="Microsoft Certified: Azure Administrator Associate (AZ-104)" />
       </a>
     </td>
-    <td valign="middle">
+    <td valign="middle" width="600">
       <a href="https://learn.microsoft.com/en-us/credentials/certifications/azure-administrator/"><strong>Microsoft Certified: Azure Administrator Associate (AZ-104)</strong></a><br/>
       <sub>Microsoft · Earned Nov 2026</sub>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="middle" width="76">
       <a href="https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/">
-        <img src="https://learn.microsoft.com/media/learn/certification/badges/microsoft-certified-fundamentals-badge.svg" width="56" height="56" alt="Microsoft Certified: Azure Fundamentals (AZ-900)" />
+        <img src="https://learn.microsoft.com/media/learn/certification/badges/microsoft-certified-fundamentals-badge.svg" width="54" height="54" alt="Microsoft Certified: Azure Fundamentals (AZ-900)" />
       </a>
     </td>
-    <td valign="middle">
+    <td valign="middle" width="600">
       <a href="https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/"><strong>Microsoft Certified: Azure Fundamentals (AZ-900)</strong></a><br/>
       <sub>Microsoft · Earned Mar 2025</sub>
     </td>
