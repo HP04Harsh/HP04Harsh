@@ -1,15 +1,21 @@
-# Harsh Pardhi
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-name-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-name-light.svg">
+  <img src="assets/header-name-light.svg" height="44" alt="Harsh Pardhi">
+</picture>
 
-**Software Engineer — Applied AI, Agentic Systems & Cloud Backend**
+<h3>Software Engineer — Applied AI, Agentic Systems &amp; Cloud Backend</h3>
 
-Architecting grounded RAG pipelines, stateful multi-agent workflows, and guardrailed cloud automation on Microsoft Azure.
+<p>Architecting grounded RAG pipelines, stateful multi-agent workflows, and guardrailed cloud automation on Microsoft Azure.</p>
 
-India · Open to Global Remote (US/EU Overlap) & India Tech Hubs (Bengaluru, Hyderabad, Pune, Chennai)
+<p><sub><strong>India</strong> &nbsp;·&nbsp; Open to <strong>Global Remote</strong> (US/EU Overlap) &nbsp;·&nbsp; Bengaluru · Hyderabad · Pune · Chennai</sub></p>
 
-[![Email](https://img.shields.io/badge/Email-harshpardhi477%40gmail.com-30363D?style=flat-square&labelColor=24292F&logo=gmail&logoColor=EA4335)](mailto:harshpardhi477@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-in%2Fharsh--pardhi-0A66C2?style=flat-square&labelColor=F6F8FA&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzBBNjZDMiI%2BPHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMwLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTR2LTguMzdINS41djguMzdoMi43N3oiLz48L3N2Zz4%3D)](https://www.linkedin.com/in/harsh-pardhi)
-[![Portfolio](https://img.shields.io/badge/Vercel-harsh--pardhi.vercel.app-30363D?style=flat-square&labelColor=000000&logo=vercel&logoColor=white)](https://harsh-pardhi.vercel.app)
-[![Resume](https://img.shields.io/badge/Resume-Download%20PDF-0969DA?style=flat-square&labelColor=24292F&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjEwIi8%2BPHBhdGggZD0iTTIgMTJoMjBNMTIgMmExNS4zIDE1LjMgMCAwIDEgNCAxMCAxNS4zIDE1LjMgMCAwIDEtNCAxMCAxNS4zIDE1LjMgMCAwIDEtNC0xMCAxNS4zIDE1LjMgMCAwIDEgNC0xMHoiLz48L3N2Zz4%3D)](https://github.com/HP04Harsh/HP04Harsh/raw/main/Harsh_Pardhi_Resume.pdf)
+<p>
+<a href="mailto:harshpardhi477@gmail.com"><img src="https://img.shields.io/badge/Email-harshpardhi477%40gmail.com-24292F?style=flat-square&labelColor=F6F8FA&logo=gmail&logoColor=EA4335" alt="Email"></a>&nbsp;
+<a href="https://www.linkedin.com/in/harsh-pardhi"><img src="https://img.shields.io/badge/LinkedIn-in%2Fharsh--pardhi-24292F?style=flat-square&labelColor=F6F8FA&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzBBNjZDMiI%2BPHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMwLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTR2LTguMzdINS41djguMzdoMi43N3oiLz48L3N2Zz4%3D" alt="LinkedIn"></a>&nbsp;
+<a href="https://harsh-pardhi.vercel.app"><img src="https://img.shields.io/badge/Vercel-harsh--pardhi.vercel.app-24292F?style=flat-square&labelColor=F6F8FA&logo=vercel&logoColor=000000" alt="Vercel Portfolio"></a>&nbsp;
+<a href="https://github.com/HP04Harsh/HP04Harsh/raw/main/Harsh_Pardhi_Resume.pdf"><img src="https://img.shields.io/badge/Resume-Download%20PDF-24292F?style=flat-square&labelColor=F6F8FA&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDk2OURBIiBzdHJva2Utd2lkdGg9IjIuMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIxMCIvPjxwYXRoIGQ9Ik0yIDEyaDIwTTEyIDJhMTUuMyAxNS4zIDAgMCAxIDQgMTAgMTUuMyAxNS4zIDAgMCAxLTQgMTAgMTUuMyAxNS4zIDAgMCAxLTQtMTAgMTUuMyAxNS4zIDAgMCAxIDQtMTB6Ii8%2BPC9zdmc%2B" alt="Download Resume PDF"></a>
+</p>
 
 ---
 
@@ -99,7 +105,7 @@ India · Open to Global Remote (US/EU Overlap) & India Tech Hubs (Bengaluru, Hyd
 <table>
   <tr>
     <td align="center" valign="middle" width="76">
-      <img src="assets/logo-mangalayatan.svg" width="52" height="52" alt="Mangalayatan University Logo" />
+      <img src="assets/logo-mangalayatan.svg" width="50" height="50" alt="Mangalayatan University Logo" />
     </td>
     <td valign="middle" width="760">
       <strong>Master of Computer Applications (MCA)</strong><br/>
@@ -108,7 +114,7 @@ India · Open to Global Remote (US/EU Overlap) & India Tech Hubs (Bengaluru, Hyd
   </tr>
   <tr>
     <td align="center" valign="middle" width="76">
-      <img src="assets/logo-bamu.png" width="52" height="52" alt="Dr. Babasaheb Ambedkar Marathwada University Logo" />
+      <img src="assets/logo-bamu.png" width="46" height="50" alt="Dr. Babasaheb Ambedkar Marathwada University Logo" />
     </td>
     <td valign="middle" width="760">
       <strong>Bachelor of Computer Applications (BCA)</strong><br/>
