@@ -65,7 +65,12 @@ Architecting grounded RAG pipelines, stateful multi-agent workflows, and guardra
 - **Enterprise AI Knowledge & Hybrid RAG Platform** &nbsp;![In Progress](https://img.shields.io/badge/In%20Progress-D29922?style=flat-square)<br/>RBAC-enforced document intelligence system (`Python`, `FastAPI`, `PostgreSQL/pgvector`, `Qdrant`, `Reranking`, `RAGAS`, `DeepEval`, `Docker`) with hybrid dense+keyword search, strict citations & automated CI evaluation gates.
 - **AI-Powered Incident Response & SRE Assistant** &nbsp;![In Progress](https://img.shields.io/badge/In%20Progress-D29922?style=flat-square)<br/>Automated RCA agent (`Python`, `FastAPI`, `LangGraph`, `Prometheus`, `Grafana`, `OpenTelemetry`, `Docker`) correlating metrics, logs & traces against runbooks with human-approved remediation.
 
-<sub><strong>Cloud, Platform &amp; BI:</strong> &nbsp;<a href="https://github.com/HP04Harsh/k8s-sec-observability"><code>k8s-sec-observability</code></a> (AKS · Terraform · Kyverno · Istio · OTel) &nbsp;·&nbsp; <a href="https://github.com/HP04Harsh/enterprise-devsecops-gitops-platform"><code>enterprise-devsecops-gitops-platform</code></a> (GitHub Actions · SonarCloud · Trivy · ArgoCD) &nbsp;·&nbsp; <a href="https://github.com/HP04Harsh/azure-multi-region-dr-terraform"><code>azure-multi-region-dr-terraform</code></a> (Multi-Region DR) &nbsp;·&nbsp; <a href="https://github.com/HP04Harsh/PowerBiReports"><code>PowerBiReports</code></a> (Loan · Insurance · UPI)</sub>
+**Cloud, Platform & BI**
+
+- **[`k8s-sec-observability`](https://github.com/HP04Harsh/k8s-sec-observability)** — Azure & Kubernetes security/observability (`Terraform`, `AKS`, `Kyverno`, `Istio`, `OpenTelemetry`).
+- **[`enterprise-devsecops-gitops-platform`](https://github.com/HP04Harsh/enterprise-devsecops-gitops-platform)** — Cloud-native CI/CD & GitOps monorepo (`GitHub Actions`, `SonarCloud`, `Checkov`, `Trivy`, `ArgoCD`).
+- **[`azure-multi-region-dr-terraform`](https://github.com/HP04Harsh/azure-multi-region-dr-terraform)** — Active-passive multi-region Azure disaster recovery (`Terraform`, `Central + South India`).
+- **[`PowerBiReports`](https://github.com/HP04Harsh/PowerBiReports)** — Interactive executive dashboards (`Power BI`, `Loan Default`, `Insurance`, `UPI`).
 
 ---
 
