@@ -55,7 +55,7 @@ Architecting grounded RAG pipelines, stateful multi-agent workflows, and guardra
 
 **Shipped Open-Source Systems**
 
-- **[GuardWrap (@shield)](https://github.com/HP04Harsh/guardwrap-shield)** &nbsp;![Open Source](https://img.shields.io/badge/Open%20Source-1A7F37?style=flat-square)<br/>1-line Python LLM guardrails & FinOps decorator (`Python`, `Redis`, `Qdrant`, `MIT`) — pre-LLM secret redaction, semantic caching, automatic fallbacks, hard budget kill switch & live telemetry dashboard.
+- **[GuardWrap (`@shield`)](https://github.com/HP04Harsh/guardwrap-shield)** &nbsp;![Open Source](https://img.shields.io/badge/Open%20Source-1A7F37?style=flat-square)<br/>1-line Python LLM guardrails & FinOps decorator (`Python`, `Redis`, `Qdrant`, `MIT`) — pre-LLM secret redaction, semantic caching, automatic fallbacks, hard budget kill switch & live telemetry dashboard.
 - **[Async Document RAG Microservice](https://github.com/HP04Harsh/qdrant-groq-rag-api)** &nbsp;![Open Source](https://img.shields.io/badge/Open%20Source-1A7F37?style=flat-square)<br/>Non-blocking ingestion worker architecture (`FastAPI`, `Redis Queue`, `Qdrant`, `Groq`) for low-latency grounded PDF QA.
 - **[Smart Search & Multimodal Document Analyzer](https://github.com/HP04Harsh/Smart-Search-Analyzer)** ([Live Demo](https://smart-search-analyzer.vercel.app)) &nbsp;![Open Source](https://img.shields.io/badge/Open%20Source-1A7F37?style=flat-square)<br/>Multimodal PDF/DOCX/vision analyzer with zero-trust client-side BYOK credential handling.
 
@@ -65,7 +65,7 @@ Architecting grounded RAG pipelines, stateful multi-agent workflows, and guardra
 - **Enterprise AI Knowledge & Hybrid RAG Platform** &nbsp;![In Progress](https://img.shields.io/badge/In%20Progress-D29922?style=flat-square)<br/>RBAC-enforced document intelligence system (`Python`, `FastAPI`, `PostgreSQL/pgvector`, `Qdrant`, `Reranking`, `RAGAS`, `DeepEval`, `Docker`) with hybrid dense+keyword search, strict citations & automated CI evaluation gates.
 - **AI-Powered Incident Response & SRE Assistant** &nbsp;![In Progress](https://img.shields.io/badge/In%20Progress-D29922?style=flat-square)<br/>Automated RCA agent (`Python`, `FastAPI`, `LangGraph`, `Prometheus`, `Grafana`, `OpenTelemetry`, `Docker`) correlating metrics, logs & traces against runbooks with human-approved remediation.
 
-<sub>**Cloud & Platform:** &nbsp;[`k8s-sec-observability`](https://github.com/HP04Harsh/k8s-sec-observability) (AKS · Terraform · Kyverno · Istio · OTel) &nbsp;·&nbsp; [`enterprise-devsecops-gitops-platform`](https://github.com/HP04Harsh/enterprise-devsecops-gitops-platform) (GitHub Actions · SonarCloud · Trivy · ArgoCD) &nbsp;·&nbsp; [zure-multi-region-dr-terraform](https://github.com/HP04Harsh/azure-multi-region-dr-terraform) (Multi-Region DR)</sub>
+<sub><strong>Cloud &amp; Platform:</strong> &nbsp;<a href="https://github.com/HP04Harsh/k8s-sec-observability"><code>k8s-sec-observability</code></a> (AKS · Terraform · Kyverno · Istio · OTel) &nbsp;·&nbsp; <a href="https://github.com/HP04Harsh/enterprise-devsecops-gitops-platform"><code>enterprise-devsecops-gitops-platform</code></a> (GitHub Actions · SonarCloud · Trivy · ArgoCD) &nbsp;·&nbsp; <a href="https://github.com/HP04Harsh/azure-multi-region-dr-terraform"><code>azure-multi-region-dr-terraform</code></a> (Multi-Region DR)</sub>
 
 ---
 
