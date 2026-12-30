@@ -6,9 +6,10 @@
 
 <h3>Software Engineer — Applied AI, Agentic Systems &amp; Cloud Backend</h3>
 
-<p>Architecting grounded RAG pipelines, stateful multi-agent workflows, and guardrailed cloud automation on Microsoft Azure.</p>
-
-<p><sub><strong>India</strong> &nbsp;·&nbsp; Open to <strong>Global Remote</strong> (US/EU Overlap) &nbsp;·&nbsp; Bengaluru · Hyderabad · Pune · Chennai</sub></p>
+<p>
+Architecting grounded RAG pipelines, stateful multi-agent workflows, and guardrailed cloud automation on Microsoft Azure.<br/>
+<sub><strong>India</strong> &nbsp;·&nbsp; Open to <strong>Global Remote</strong> (US/EU Overlap) &nbsp;·&nbsp; Bengaluru · Hyderabad · Pune · Chennai</sub>
+</p>
 
 <p>
 <a href="mailto:harshpardhi477@gmail.com"><img src="https://img.shields.io/badge/Email-harshpardhi477%40gmail.com-24292F?style=flat-square&labelColor=F6F8FA&logo=gmail&logoColor=EA4335" alt="Email"></a>&nbsp;
@@ -52,11 +53,19 @@
 
 ### Flagship & Production Systems
 
-1. **Autonomous Cloud Migration & Cutover Agent** &nbsp;![In Progress](https://img.shields.io/badge/In%20Progress-D29922?style=flat-square)<br/>Stateful multi-agent migration engine (`Python`, `FastAPI`, `LangGraph`, `MCP`, `MongoDB`, `Microsoft Graph API`, `Docker`) with ACL risk detection, idempotent batch manifests, Human-in-the-Loop approval gates, and LlamaFirewall guardrails.
-2. **Enterprise AI Knowledge & Hybrid RAG Platform** &nbsp;![In Progress](https://img.shields.io/badge/In%20Progress-D29922?style=flat-square)<br/>RBAC-enforced document intelligence system (`Python`, `FastAPI`, `PostgreSQL/pgvector`, `Qdrant`, `Reranking`, `RAGAS`, `DeepEval`, `Docker`) with hybrid dense+keyword search, strict citations, and automated CI evaluation gates.
-3. **AI-Powered Incident Response & SRE Assistant** &nbsp;![In Progress](https://img.shields.io/badge/In%20Progress-D29922?style=flat-square)<br/>Automated RCA agent (`Python`, `FastAPI`, `LangGraph`, `Prometheus`, `Grafana`, `OpenTelemetry`, `Docker`) correlating metrics, logs, and traces against runbooks with human-approved remediation.
-4. **[Async Document RAG Microservice](https://github.com/HP04Harsh/qdrant-groq-rag-api)** — Non-blocking ingestion worker architecture (`FastAPI`, `Redis Queue`, `Qdrant`, `Groq`) for low-latency grounded QA.
-5. **[Smart Search & Multimodal Document Analyzer](https://github.com/HP04Harsh/Smart-Search-Analyzer)** ([Live Demo](https://smart-search-analyzer.vercel.app)) — Multimodal PDF/DOCX/vision analyzer with zero-trust client-side BYOK credential handling.
+**Shipped Open-Source Systems**
+
+- **[GuardWrap (@shield)](https://github.com/HP04Harsh/guardwrap-shield)** &nbsp;![Open Source](https://img.shields.io/badge/Open%20Source-1A7F37?style=flat-square)<br/>1-line Python LLM guardrails & FinOps decorator (`Python`, `Redis`, `Qdrant`, `MIT`) — pre-LLM secret redaction, semantic caching, automatic fallbacks, hard budget kill switch & live telemetry dashboard.
+- **[Async Document RAG Microservice](https://github.com/HP04Harsh/qdrant-groq-rag-api)** &nbsp;![Open Source](https://img.shields.io/badge/Open%20Source-1A7F37?style=flat-square)<br/>Non-blocking ingestion worker architecture (`FastAPI`, `Redis Queue`, `Qdrant`, `Groq`) for low-latency grounded PDF QA.
+- **[Smart Search & Multimodal Document Analyzer](https://github.com/HP04Harsh/Smart-Search-Analyzer)** ([Live Demo](https://smart-search-analyzer.vercel.app)) &nbsp;![Open Source](https://img.shields.io/badge/Open%20Source-1A7F37?style=flat-square)<br/>Multimodal PDF/DOCX/vision analyzer with zero-trust client-side BYOK credential handling.
+
+**Flagship Architectures (Active Build)**
+
+- **Autonomous Cloud Migration & Cutover Agent** &nbsp;![In Progress](https://img.shields.io/badge/In%20Progress-D29922?style=flat-square)<br/>Stateful multi-agent migration engine (`Python`, `FastAPI`, `LangGraph`, `MCP`, `MongoDB`, `Microsoft Graph API`, `Docker`) with ACL risk detection, idempotent batch manifests, Human-in-the-Loop approval gates & LlamaFirewall guardrails.
+- **Enterprise AI Knowledge & Hybrid RAG Platform** &nbsp;![In Progress](https://img.shields.io/badge/In%20Progress-D29922?style=flat-square)<br/>RBAC-enforced document intelligence system (`Python`, `FastAPI`, `PostgreSQL/pgvector`, `Qdrant`, `Reranking`, `RAGAS`, `DeepEval`, `Docker`) with hybrid dense+keyword search, strict citations & automated CI evaluation gates.
+- **AI-Powered Incident Response & SRE Assistant** &nbsp;![In Progress](https://img.shields.io/badge/In%20Progress-D29922?style=flat-square)<br/>Automated RCA agent (`Python`, `FastAPI`, `LangGraph`, `Prometheus`, `Grafana`, `OpenTelemetry`, `Docker`) correlating metrics, logs & traces against runbooks with human-approved remediation.
+
+<sub>**Cloud & Platform:** &nbsp;[`k8s-sec-observability`](https://github.com/HP04Harsh/k8s-sec-observability) (AKS · Terraform · Kyverno · Istio · OTel) &nbsp;·&nbsp; [`enterprise-devsecops-gitops-platform`](https://github.com/HP04Harsh/enterprise-devsecops-gitops-platform) (GitHub Actions · SonarCloud · Trivy · ArgoCD) &nbsp;·&nbsp; [zure-multi-region-dr-terraform](https://github.com/HP04Harsh/azure-multi-region-dr-terraform) (Multi-Region DR)</sub>
 
 ---
 
@@ -105,7 +114,7 @@
 <table>
   <tr>
     <td align="center" valign="middle" width="76">
-      <img src="assets/logo-mangalayatan.svg" width="50" height="50" alt="Mangalayatan University Logo" />
+      <img src="assets/logo-mangalayatan.svg" height="48" alt="Mangalayatan University Logo" />
     </td>
     <td valign="middle" width="760">
       <strong>Master of Computer Applications (MCA)</strong><br/>
@@ -114,7 +123,7 @@
   </tr>
   <tr>
     <td align="center" valign="middle" width="76">
-      <img src="assets/logo-bamu.png" width="46" height="50" alt="Dr. Babasaheb Ambedkar Marathwada University Logo" />
+      <img src="assets/logo-bamu.png" height="48" alt="Dr. Babasaheb Ambedkar Marathwada University Logo" />
     </td>
     <td valign="middle" width="760">
       <strong>Bachelor of Computer Applications (BCA)</strong><br/>
