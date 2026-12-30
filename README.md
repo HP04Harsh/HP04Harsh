@@ -8,7 +8,7 @@
 
 <p>
 Architecting grounded RAG pipelines, stateful multi-agent workflows, and guardrailed cloud automation on Microsoft Azure.<br/>
-<sub><strong>India</strong> &nbsp;·&nbsp; Open to <strong>Global Remote</strong> (US/EU Overlap) &nbsp;·&nbsp; Bengaluru · Hyderabad · Pune · Chennai</sub>
+<sub><strong>India</strong> &nbsp;·&nbsp; <strong>2+ Years Experience</strong> &nbsp;·&nbsp; Open to <strong>Global Remote</strong> (US/EU Overlap) &nbsp;·&nbsp; Bengaluru · Hyderabad · Pune · Chennai</sub>
 </p>
 
 <p>
